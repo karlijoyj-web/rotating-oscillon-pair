@@ -1,5 +1,7 @@
 # Two oscillons that capture, merge and spin down
 
+Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
+
 In this simulation, two round pulses of energy skim past each other, get caught in orbit, and merge into a spinning oval.
 
 ![Hubble’s NGC 1300 on the left and the simulated oscillon energy density on the right. In both, two arms curl away from the ends of a bright central bar.](figures/galaxy-and-oscillon.png)
@@ -9,8 +11,6 @@ In this simulation, two round pulses of energy skim past each other, get caught 
 [**Watch the pair rotate**](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif) (one recorded lap from earlier in the run) · [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
 
 ## What failed and what is weak
-
-Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
 1. **Two sampled speeds capture for at least 5,000. Only the baseline has the four-million-unit history.** In the original five-neighbour test, changing the impact parameter or speed by ±1%, or the relative phase by 5°, led to escape in all five cases. Three had been predicted to capture. A second speed scan found a capture at 0.1% below baseline. It retained 97.55% of the launch energy inside radius 16 at 2,400 and 96.82% at 5,000. At 0.1% above baseline the pair left after 2.52 turns. Both signs at 0.25% and 0.5% also escaped. The number of turns increased toward the baseline from both sides at the sampled speeds. The edges and connectedness of a capture band remain unknown. The baseline escaped on spacing 0.20 and captured on 2/15 and 0.10. The new speed scan used 0.10 only. [Measured follow-up](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/RESULT.md)
 
