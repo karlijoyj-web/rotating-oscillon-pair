@@ -1,0 +1,68 @@
+{
+  "historical": {
+    "steps": [
+      0,
+      13,
+      47,
+      91,
+      120,
+      230,
+      360
+    ],
+    "radii": [
+      16,
+      40
+    ],
+    "initial_max_discrepancy_by_quantity": [
+      1.3944401189291966e-13,
+      1.3855583347321954e-13,
+      6.659567848891178e-16,
+      4.553553443597397e-13,
+      2.162673325314542e-16
+    ],
+    "quantity_order": [
+      "K",
+      "Kskew",
+      "Fgrid",
+      "nonlinear_torque",
+      "boundary_primitive"
+    ],
+    "one_step_max_absolute_residual_by_radius": [
+      1.3692016541822644e-15,
+      2.5000109675574894e-15
+    ]
+  },
+  "forward": {
+    "steps": [
+      0,
+      13,
+      47,
+      91,
+      120,
+      230,
+      360
+    ],
+    "radii": [
+      16,
+      40
+    ],
+    "initial_max_discrepancy_by_quantity": [
+      7.460698725481052e-14,
+      7.638334409421077e-14,
+      1.8817141855115294e-15,
+      4.800315960701296e-14,
+      6.838632868619989e-16
+    ],
+    "quantity_order": [
+      "K",
+      "Kskew",
+      "Fgrid",
+      "nonlinear_torque",
+      "boundary_primitive"
+    ],
+    "one_step_max_absolute_residual_by_radius": [
+      5.027997739296894e-15,
+      4.365662020257288e-15
+    ]
+  }
+}

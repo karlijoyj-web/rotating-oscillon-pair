@@ -1,0 +1,225 @@
+{
+  "f": {
+    "spin": [
+      {
+        "t": 1000,
+        "L16": 735.6754187864012,
+        "measurement": "native snapshot"
+      },
+      {
+        "t": 20000,
+        "L16": 453.6451352243963,
+        "measurement": "native snapshot"
+      },
+      {
+        "t": 40000,
+        "L16": 247.0614642852509,
+        "measurement": "native snapshot"
+      },
+      {
+        "t": 60000,
+        "L16": 151.32098769832652,
+        "measurement": "native snapshot"
+      },
+      {
+        "t": 80000,
+        "L16": 110.494799592183,
+        "measurement": "native snapshot"
+      },
+      {
+        "t": 80110,
+        "L16": 110.34076824989069,
+        "measurement": "220-unit native average"
+      }
+    ],
+    "turning": [
+      {
+        "age": 1000,
+        "mid": 1160,
+        "omega": 0.023425372646942166,
+        "pitch": 1.657124800632765
+      },
+      {
+        "age": 2400,
+        "mid": 2560,
+        "omega": 0.024024775212552935
+      },
+      {
+        "age": 10000,
+        "mid": 10160,
+        "omega": 0.025193259947733984
+      },
+      {
+        "age": 20000,
+        "mid": 20160,
+        "omega": 0.02655669575084975,
+        "pitch": 1.6614857703199066
+      },
+      {
+        "age": 40000,
+        "mid": 40160,
+        "omega": 0.028536501176699723,
+        "pitch": 1.6673145429493754
+      },
+      {
+        "age": 60000,
+        "mid": 60160,
+        "omega": 0.029412711899327336,
+        "pitch": 1.6707387329850696
+      },
+      {
+        "age": 80000,
+        "mid": 79840,
+        "omega": 0.02976866866319403,
+        "pitch": 1.6723537400794106
+      }
+    ],
+    "flux": [
+      {
+        "t": 1200.0,
+        "total": 0.04677468116733347,
+        "m4": 0.0002225367744756581,
+        "m6": 0.012424331482549685,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/middle-2400.npz"
+      },
+      {
+        "t": 1600.0,
+        "total": 0.03018940563217303,
+        "m4": 4.3690921981078374e-05,
+        "m6": 0.007098334251341206,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/middle-2400.npz"
+      },
+      {
+        "t": 2000.0,
+        "total": 0.0220025679862048,
+        "m4": 1.6600949538556605e-05,
+        "m6": 0.004313885671422578,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/middle-2400.npz"
+      },
+      {
+        "t": 2300.0,
+        "total": 0.01963906369555793,
+        "m4": 2.2002674143075043e-05,
+        "m6": 0.0037425010290711275,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/middle-2400.npz"
+      },
+      {
+        "t": 80420.0,
+        "total": 0.001383418395267062,
+        "m4": -1.8605535989199217e-08,
+        "m6": 0.001260447479592361,
+        "source": "artifacts/orbs-overlap/inside-the-pill/outgoing-f-80000.npz"
+      }
+    ]
+  },
+  "h": {
+    "spin": [
+      {
+        "t": 1216.0,
+        "L16": 726.7807096005752,
+        "L16_fourth": 726.3936872229742,
+        "time_bounds": [
+          1200.6000000000001,
+          1231.4
+        ],
+        "pitch": 1.657523852075215,
+        "measurement": "sampled signed-field movie"
+      },
+      {
+        "t": 80110,
+        "L16": 109.65759249118217,
+        "measurement": "220-unit native average"
+      }
+    ],
+    "turning": [
+      {
+        "age": 1000,
+        "mid": 1160,
+        "omega": 0.02339878054969702,
+        "pitch": 1.657523852075215
+      },
+      {
+        "age": 2400,
+        "mid": 2560,
+        "omega": 0.024007913525422305
+      },
+      {
+        "age": 10000,
+        "mid": 10160,
+        "omega": 0.025198161032694285
+      },
+      {
+        "age": 20000,
+        "mid": 20160,
+        "omega": 0.02657022385912723
+      },
+      {
+        "age": 40000,
+        "mid": 40160,
+        "omega": 0.028558364905217334
+      },
+      {
+        "age": 60000,
+        "mid": 60160,
+        "omega": 0.02943160295140163
+      },
+      {
+        "age": 80000,
+        "mid": 79840,
+        "omega": 0.029784724969265552,
+        "pitch": 1.6722882800179448
+      }
+    ],
+    "flux": [
+      {
+        "t": 1200.0,
+        "total": 0.047648770063240885,
+        "m4": 0.0002446760002582672,
+        "m6": 0.01376570935449062,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/fine-2400.npz"
+      },
+      {
+        "t": 1600.0,
+        "total": 0.03293454415577739,
+        "m4": 4.1489191776471286e-05,
+        "m6": 0.008362971956700726,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/fine-2400.npz"
+      },
+      {
+        "t": 2000.0,
+        "total": 0.02474636170363232,
+        "m4": 1.666432731130719e-05,
+        "m6": 0.005200296858535529,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/fine-2400.npz"
+      },
+      {
+        "t": 2300.0,
+        "total": 0.018224080554786273,
+        "m4": 1.8827934406083112e-05,
+        "m6": 0.003098928909540822,
+        "source": "artifacts/orbs-overlap/the-ripple-rings/recordings/fine-2400.npz"
+      },
+      {
+        "t": 80420.0,
+        "total": 0.0013690444090465655,
+        "m4": -2.49836594161851e-07,
+        "m6": 0.0012488509927288112,
+        "source": "artifacts/orbs-overlap/inside-the-pill/outgoing-h-80000.npz"
+      }
+    ],
+    "baseline_4000_5000": {
+      "bounds": [
+        4000.0,
+        5000.0
+      ],
+      "cadence": 4,
+      "block_size": 0.8,
+      "mean_energy_fraction": 0.9697720400320764,
+      "mean_R80": 7.79849990845254,
+      "compact_fraction": 1.0,
+      "bar_fraction": 1.0,
+      "signed_turns": -3.874775947906498,
+      "directional_consistency": 1.0000000000000002
+    }
+  }
+}

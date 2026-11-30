@@ -1,0 +1,812 @@
+{
+  "edge": {
+    "archived": {
+      "speed-minus": {
+        "start": 100.0,
+        "last_counted": 510.0,
+        "half_energy_gone": 520.0,
+        "turns": -1.0474192772588027,
+        "end_energy": 9.596339659829979e-06,
+        "end_time": 5000.0,
+        "capture": false
+      },
+      "speed-plus": {
+        "start": 100.0,
+        "last_counted": 390.0,
+        "half_energy_gone": 400.0,
+        "turns": -0.6077735514765575,
+        "end_energy": 1.0136104262620789e-05,
+        "end_time": 5000.0,
+        "capture": false
+      },
+      "impact-minus": {
+        "start": 100.0,
+        "last_counted": 470.0,
+        "half_energy_gone": 480.0,
+        "turns": -0.9479537884619113,
+        "end_energy": 1.726450448011622e-05,
+        "end_time": 5000.0,
+        "capture": false
+      },
+      "impact-plus": {
+        "start": 100.0,
+        "last_counted": 330.0,
+        "half_energy_gone": 340.0,
+        "turns": -0.4465575497309749,
+        "end_energy": 1.6333508078612942e-05,
+        "end_time": 5000.0,
+        "capture": false
+      },
+      "phase-five": {
+        "start": 100.0,
+        "last_counted": 670.0,
+        "half_energy_gone": 680.0,
+        "turns": -1.6203836079201464,
+        "end_energy": 4.4812242859927085e-06,
+        "end_time": 5000.0,
+        "capture": false
+      }
+    },
+    "cases": {
+      "-100": {
+        "start": 100.0,
+        "last_counted": 510.0,
+        "half_energy_gone": 520.0,
+        "turns": -1.0474192772588016,
+        "end_energy": 0.00034439371948627597,
+        "end_time": 700.0,
+        "capture": false,
+        "speed": 0.12177,
+        "native_error": 2.5812231907451633e-07
+      },
+      "-50": {
+        "start": 100.0,
+        "last_counted": 530.0,
+        "half_energy_gone": 540.0,
+        "turns": -1.1529322617426228,
+        "end_energy": 0.00022993632255957925,
+        "end_time": 2400.0,
+        "capture": false,
+        "speed": 0.122385,
+        "native_error": 2.5893953026212557e-07
+      },
+      "-25": {
+        "start": 100.0,
+        "last_counted": 790.0,
+        "half_energy_gone": 800.0,
+        "turns": -2.0165294647768297,
+        "end_energy": 0.0003355259771673108,
+        "end_time": 2400.0,
+        "capture": false,
+        "speed": 0.12269250000000001,
+        "native_error": 2.5405945347500847e-07
+      },
+      "-10": {
+        "start": 100.0,
+        "last_counted": 2400.0,
+        "half_energy_gone": null,
+        "turns": -8.422280719184144,
+        "end_energy": 0.9755339587872495,
+        "end_time": 2400.0,
+        "capture": true,
+        "speed": 0.122877,
+        "native_error": 2.6090691696012414e-07
+      },
+      "0": {
+        "start": 100.0,
+        "last_counted": 2400.0,
+        "half_energy_gone": null,
+        "turns": -8.418681061840086,
+        "end_energy": 0.9758995939217499,
+        "end_time": 2400.0,
+        "capture": true,
+        "speed": 0.123,
+        "native_error": 2.548459612228271e-07
+      },
+      "10": {
+        "start": 100.0,
+        "last_counted": 930.0,
+        "half_energy_gone": 940.0,
+        "turns": -2.5174290533112553,
+        "end_energy": 0.00039721162576406016,
+        "end_time": 2400.0,
+        "capture": false,
+        "speed": 0.12312299999999998,
+        "native_error": 2.5653407886849777e-07
+      },
+      "25": {
+        "start": 100.0,
+        "last_counted": 540.0,
+        "half_energy_gone": 550.0,
+        "turns": -1.1474424989167236,
+        "end_energy": 0.0001484443060289892,
+        "end_time": 2400.0,
+        "capture": false,
+        "speed": 0.12330749999999999,
+        "native_error": 2.526668234636986e-07
+      },
+      "50": {
+        "start": 100.0,
+        "last_counted": 410.0,
+        "half_energy_gone": 420.0,
+        "turns": -0.714426974601772,
+        "end_energy": 8.559867663654172e-05,
+        "end_time": 2400.0,
+        "capture": false,
+        "speed": 0.12361499999999999,
+        "native_error": 2.541238091069431e-07
+      }
+    },
+    "extension": {
+      "start": 100.0,
+      "last_counted": 5000.0,
+      "half_energy_gone": null,
+      "turns": -18.452467384072587,
+      "end_energy": 0.9682366632739093,
+      "end_time": 5000.0,
+      "capture": true,
+      "mean_final_1000_energy": 0.9693722300579286
+    },
+    "duplicate_archive_errors": {
+      "E16": 0.0,
+      "Qreal": 9.022187441587448e-10,
+      "Qimag": 2.3283064365386963e-09
+    },
+    "calls": {
+      "E1": true,
+      "E2": true,
+      "E3": false,
+      "E4": true
+    }
+  },
+  "slower_peaks": {
+    "0.6": {
+      "turns_100_510": -1.0432273847286728,
+      "turns_160_420": -0.8209126832114916,
+      "minimum_separation": 11.312495047048351,
+      "time_of_minimum": 288,
+      "maximum_midpoint_offset": 2.808396771375655e-07,
+      "largest_two_unit_step_turns": 0.011287296460428975
+    },
+    "1.2": {
+      "turns_100_510": -1.0438801252034244,
+      "turns_160_420": -0.8221941317624156,
+      "minimum_separation": 10.587797904317442,
+      "time_of_minimum": 288,
+      "maximum_midpoint_offset": 7.621996079830145e-08,
+      "largest_two_unit_step_turns": 0.010725758193722124
+    },
+    "1.8": {
+      "turns_100_510": -1.0445679378365376,
+      "turns_160_420": -0.8235439118237582,
+      "minimum_separation": 9.829294098976355,
+      "time_of_minimum": 292,
+      "maximum_midpoint_offset": 5.3338155979357543e-08,
+      "largest_two_unit_step_turns": 0.010366612545832765
+    },
+    "overlapping_disk_minimum": 4.658043553529938
+  },
+  "sun": {
+    "h": {
+      "round": {
+        "initial_energy": 862.3472730243935,
+        "final_mean_energy_retained": 0.9995471883939243,
+        "initial_width": 1.0000000000000004,
+        "late_peak_width": 1.0000015241289875,
+        "late_min_width": 1.000000000092693,
+        "max_abs_J": 1.0832389372057987e-16,
+        "max_abs_normalized_quadrupole": 2.0388747400288823e-05,
+        "native_error": 2.8165882515196472e-08
+      },
+      "half": {
+        "initial_energy": 865.4252734234445,
+        "final_mean_energy_retained": 0.9991022190893516,
+        "initial_width": 1.1131359830802365,
+        "late_peak_width": 1.0747906920366235,
+        "late_min_width": 1.0000932535597642,
+        "max_abs_J": 8.242073416197079e-16,
+        "max_abs_normalized_quadrupole": 0.10940945437067756,
+        "native_error": 2.867499349079594e-08,
+        "switches": 119,
+        "median_switch_spacing": 50.31889940913311,
+        "late_median_spacing": 50.278215798638485,
+        "smallest_between_switch_peak": 0.06828021474294038
+      },
+      "full": {
+        "initial_energy": 874.658420645791,
+        "final_mean_energy_retained": 0.9993366316621665,
+        "initial_width": 1.2356426346993534,
+        "late_peak_width": 1.206723534224587,
+        "late_min_width": 1.0002104324370802,
+        "max_abs_J": 2.0875219232264144e-15,
+        "max_abs_normalized_quadrupole": 0.208489025076452,
+        "native_error": 3.279348126383752e-08,
+        "switches": 116,
+        "median_switch_spacing": 51.71217852942391,
+        "late_median_spacing": 51.714328289989226,
+        "smallest_between_switch_peak": 0.17803080334232024
+      },
+      "turning_quarter_period": 50.69764967402609,
+      "nonradial_rms_fraction_at_preparation": 0.011158019063261217
+    },
+    "f": {
+      "round": {
+        "initial_energy": 864.0228018715181,
+        "final_mean_energy_retained": 0.9995685282577452,
+        "initial_width": 1.000000000000001,
+        "late_peak_width": 1.0000014715470007,
+        "late_min_width": 1.0000000009654673,
+        "max_abs_J": 1.191656772174185e-16,
+        "max_abs_normalized_quadrupole": 2.0632405599197568e-05,
+        "native_error": 1.687739992206616e-07
+      },
+      "half": {
+        "initial_energy": 867.1120226246038,
+        "final_mean_energy_retained": 0.9990620126306881,
+        "initial_width": 1.1132710426076773,
+        "late_peak_width": 1.0708944331422068,
+        "late_min_width": 1.0000748547506124,
+        "max_abs_J": 7.815277303790054e-16,
+        "max_abs_normalized_quadrupole": 0.11015460081936218,
+        "native_error": 1.4142681492579356e-07,
+        "switches": 119,
+        "median_switch_spacing": 50.37876808551346,
+        "late_median_spacing": 50.32752764277939,
+        "smallest_between_switch_peak": 0.06488514656371153
+      },
+      "full": {
+        "initial_energy": 876.3786697198245,
+        "final_mean_energy_retained": 0.9994676571123262,
+        "initial_width": 1.2358964688819338,
+        "late_peak_width": 1.2112605223043242,
+        "late_min_width": 1.0002041654712672,
+        "max_abs_J": 1.7262856050715007e-15,
+        "max_abs_normalized_quadrupole": 0.20868549390902966,
+        "native_error": 1.548772084469796e-07,
+        "switches": 116,
+        "median_switch_spacing": 51.80780892654184,
+        "late_median_spacing": 51.80881567025972,
+        "smallest_between_switch_peak": 0.18099143631676815
+      },
+      "turning_quarter_period": 50.77634108366558,
+      "nonradial_rms_fraction_at_preparation": 0.011132574870369668
+    },
+    "azimuthal_h": {
+      "initial_energy": 862.2341464979465,
+      "final_mean_energy_retained": 0.9996590213356464,
+      "initial_width": 1.0000000000000004,
+      "late_peak_width": 1.000001516961306,
+      "late_min_width": 1.0000000010149717,
+      "max_abs_J": 1.9530528355765034e-18,
+      "max_abs_normalized_quadrupole": 2.101538132642842e-05,
+      "native_error": 2.985546521117044e-08
+    },
+    "calls": {
+      "S1": true,
+      "S2": true,
+      "S3": false
+    }
+  },
+  "spin": {
+    "historical": {
+      "age": 4117800,
+      "native_120_step_max_error": 1.4216190447058352e-07,
+      "ring_samples": 16501,
+      "stock_samples": 16501,
+      "same_endpoint_legacy_weights": {
+        "start": 4117917.134719362,
+        "end": 4119900.0,
+        "clockwise_turns": 10.00012480305491,
+        "disks": {
+          "16": {
+            "physical_loss": 0.0032340908760009057,
+            "skew_loss": 0.003235129114986357,
+            "ring_flux": 0.002307440665070382,
+            "grid_out": 0.0023403813195962847,
+            "grid_torque": -0.000889469880265008,
+            "ring_1024": 0.0023075217987400163,
+            "ring_512": 0.002308223070468542,
+            "ring_256": 0.0023083667312143695,
+            "ring_half_cadence": 0.002307486431748783,
+            "torque_half_cadence": -0.0008733580404154571,
+            "boundary_primitive_integral": -9.467560382032126e-12,
+            "skew_residual": 5.277915125064415e-06
+          },
+          "40": {
+            "physical_loss": 0.0032353056721587947,
+            "skew_loss": 0.003235167055450461,
+            "ring_flux": 0.0023164550437641753,
+            "grid_out": 0.0023404299623986497,
+            "grid_torque": -0.0008894699696715728,
+            "ring_1024": 0.0023181560096611066,
+            "ring_512": 0.0023129305356832386,
+            "ring_256": 0.0023286865835611785,
+            "ring_half_cadence": 0.0023164137401471946,
+            "torque_half_cadence": -0.000873358129844157,
+            "boundary_primitive_integral": -2.0398770551945804e-13,
+            "skew_residual": 5.267123380238306e-06
+          }
+        },
+        "core_loss": 0.0032340908760009057,
+        "shell_change": -1.2147961578889976e-06,
+        "outward_ring_flux": 0.0023164550437641753,
+        "stress_gap": 0.0009188506283946195,
+        "stress_gap_fraction": 0.284114041201841,
+        "skew_core_loss": 0.003235129114986357,
+        "skew_shell_change": -3.79404641037695e-08,
+        "outward_grid_flux": 0.0023404299623986497,
+        "nonlinear_lattice_torque": -0.0008894699696715728,
+        "grid_flux_fraction": 0.7234425209049252,
+        "lattice_torque_loss_fraction": 0.2749411037572526,
+        "grid_residual": 5.267123380238306e-06,
+        "grid_residual_fraction": 0.0016281029884832026
+      },
+      "matched_mean": {
+        "start": 4117917.134719362,
+        "end": 4119900.0,
+        "clockwise_turns": 10.00012480305491,
+        "disks": {
+          "16": {
+            "physical_loss": 0.003213553290754234,
+            "skew_loss": 0.003213547767117575,
+            "ring_flux": 0.0023075680368052644,
+            "grid_out": 0.002339961561919774,
+            "grid_torque": -0.0008726557291727329,
+            "ring_1024": 0.002307648624801913,
+            "ring_512": 0.0023083468047566365,
+            "ring_256": 0.0023084921896016405,
+            "ring_half_cadence": 0.002307566352420843,
+            "torque_half_cadence": -0.0008724821075682098,
+            "boundary_primitive_integral": -9.45514831830723e-12,
+            "skew_residual": 9.304760250681112e-07
+          },
+          "40": {
+            "physical_loss": 0.0032136228618249163,
+            "skew_loss": 0.0032136215221898468,
+            "ring_flux": 0.0023157579642066176,
+            "grid_out": 0.0023400356471378453,
+            "grid_torque": -0.0008726558185148275,
+            "ring_1024": 0.0023174599097996076,
+            "ring_512": 0.0023122351527683654,
+            "ring_256": 0.002327996807029514,
+            "ring_half_cadence": 0.0023157508382188126,
+            "torque_half_cadence": -0.0008724821969427322,
+            "boundary_primitive_integral": -2.0351709622095622e-13,
+            "skew_residual": 9.300565371739289e-07
+          }
+        },
+        "core_loss": 0.003213553290754234,
+        "shell_change": -6.957107068217283e-08,
+        "outward_ring_flux": 0.0023157579642066176,
+        "stress_gap": 0.0008978648976182987,
+        "stress_gap_fraction": 0.2793994113001207,
+        "skew_core_loss": 0.003213547767117575,
+        "skew_shell_change": -7.375507227180833e-08,
+        "outward_grid_flux": 0.0023400356471378453,
+        "nonlinear_lattice_torque": -0.0008726558185148275,
+        "grid_flux_fraction": 0.7281782679822322,
+        "lattice_torque_loss_fraction": 0.2715552659413447,
+        "grid_residual": 9.300565371739289e-07,
+        "grid_residual_fraction": 0.0002894173681470286
+      },
+      "shorter_mean": {
+        "start": 4117917.134719362,
+        "end": 4119900.0,
+        "clockwise_turns": 10.00012480305491,
+        "disks": {
+          "16": {
+            "physical_loss": 0.003212807478245594,
+            "skew_loss": 0.003212823997690961,
+            "ring_flux": 0.0023074986697790806,
+            "grid_out": 0.002339918981767796,
+            "grid_torque": -0.0008719669358567289,
+            "ring_1024": 0.002307579298201112,
+            "ring_512": 0.0023082775489535134,
+            "ring_256": 0.0023084227954983283,
+            "ring_half_cadence": 0.0023075005130007023,
+            "torque_half_cadence": -0.0008722664895771467,
+            "boundary_primitive_integral": -9.454292795506803e-12,
+            "skew_residual": 9.380800664364692e-07
+          },
+          "40": {
+            "physical_loss": 0.0032129406443823783,
+            "skew_loss": 0.0032129408781873536,
+            "ring_flux": 0.002315751914206145,
+            "grid_out": 0.0023400358591877234,
+            "grid_torque": -0.0008719670251794896,
+            "ring_1024": 0.0023174538438310286,
+            "ring_512": 0.002312229106599037,
+            "ring_256": 0.0023279907533151284,
+            "ring_half_cadence": 0.0023157445550415438,
+            "torque_half_cadence": -0.0008722665789238829,
+            "boundary_primitive_integral": -2.03511595237513e-13,
+            "skew_residual": 9.379938201405568e-07
+          }
+        },
+        "core_loss": 0.003212807478245594,
+        "shell_change": -1.3316613678426847e-07,
+        "outward_ring_flux": 0.002315751914206145,
+        "stress_gap": 0.0008971887301762334,
+        "stress_gap_fraction": 0.2792538103360485,
+        "skew_core_loss": 0.003212823997690961,
+        "skew_shell_change": -1.1688049639246856e-07,
+        "outward_grid_flux": 0.0023400358591877234,
+        "nonlinear_lattice_torque": -0.0008719670251794896,
+        "grid_flux_fraction": 0.7283423744560842,
+        "lattice_torque_loss_fraction": 0.2714020518416719,
+        "grid_residual": 9.379938201405568e-07,
+        "grid_residual_fraction": 0.00029195306708823385
+      },
+      "raw_at_matched_times": {
+        "start": 4117917.134719362,
+        "end": 4119900.0,
+        "clockwise_turns": 10.00012480305491,
+        "disks": {
+          "16": {
+            "physical_loss": 0.0031606987294692246,
+            "skew_loss": 0.00316205818228088,
+            "ring_flux": 0.002320403547912997,
+            "grid_out": 0.002350893215784854,
+            "grid_torque": -0.0008144202583704952,
+            "ring_1024": 0.00232048308417557,
+            "ring_512": 0.002321184366730322,
+            "ring_256": 0.002321326265097384,
+            "ring_half_cadence": 0.0023185852943590625,
+            "torque_half_cadence": -0.000840025799858232,
+            "boundary_primitive_integral": -9.406713945092473e-12,
+            "skew_residual": -3.2552918744691147e-06
+          },
+          "40": {
+            "physical_loss": 0.0031531696879376625,
+            "skew_loss": 0.0031520451399229543,
+            "ring_flux": 0.0023180544311376793,
+            "grid_out": 0.0023412044239571506,
+            "grid_torque": -0.0008144203476221246,
+            "ring_1024": 0.002319771574937286,
+            "ring_512": 0.0023145409253715436,
+            "ring_256": 0.0023303075663571576,
+            "ring_half_cadence": 0.0023176609155632927,
+            "torque_half_cadence": -0.0008400258891255513,
+            "boundary_primitive_integral": -2.0522016364891765e-13,
+            "skew_residual": -3.5796316563208638e-06
+          }
+        },
+        "core_loss": 0.0031606987294692246,
+        "shell_change": 7.529041531562086e-06,
+        "outward_ring_flux": 0.0023180544311376793,
+        "stress_gap": 0.0008351152567999832,
+        "stress_gap_fraction": 0.26421855680633755,
+        "skew_core_loss": 0.00316205818228088,
+        "skew_shell_change": 1.0013042357925883e-05,
+        "outward_grid_flux": 0.0023412044239571506,
+        "nonlinear_lattice_torque": -0.0008144203476221246,
+        "grid_flux_fraction": 0.7404052326033972,
+        "lattice_torque_loss_fraction": 0.25756020309362576,
+        "grid_residual": -3.5796316563208638e-06,
+        "grid_residual_fraction": -0.001132057492294078
+      },
+      "raw_first_ten_turns": {
+        "start": 4117800,
+        "end": 4119782.8575861496,
+        "clockwise_turns": 10.0,
+        "disks": {
+          "16": {
+            "physical_loss": 0.0030175161830694464,
+            "skew_loss": 0.0030162525267876106,
+            "ring_flux": 0.0023007525737593123,
+            "grid_out": 0.002332783953600675,
+            "grid_torque": -0.0006935692763517165,
+            "ring_1024": 0.002300836515291311,
+            "ring_512": 0.0023015240126600233,
+            "ring_256": 0.0023016740410631595,
+            "ring_half_cadence": 0.0023010509431563354,
+            "torque_half_cadence": -0.000738496079675945,
+            "boundary_primitive_integral": -9.382321100412613e-12,
+            "skew_residual": -1.0100703164781042e-05
+          },
+          "40": {
+            "physical_loss": 0.003025896292032648,
+            "skew_loss": 0.003027049899941403,
+            "ring_flux": 0.0023186727813973426,
+            "grid_out": 0.0023434161624058974,
+            "grid_torque": -0.0006935693655617289,
+            "ring_1024": 0.0023203718399255192,
+            "ring_512": 0.002315148460765681,
+            "ring_256": 0.002330884262861443,
+            "ring_half_cadence": 0.0023181905917426934,
+            "torque_half_cadence": -0.0007384961690515915,
+            "boundary_primitive_integral": -2.0318595390304076e-13,
+            "skew_residual": -9.935628026223236e-06
+          }
+        },
+        "core_loss": 0.0030175161830694464,
+        "shell_change": -8.380108963201849e-06,
+        "outward_ring_flux": 0.0023186727813973426,
+        "stress_gap": 0.0007072235106353056,
+        "stress_gap_fraction": 0.23437273165372424,
+        "skew_core_loss": 0.0030162525267876106,
+        "skew_shell_change": -1.0797373153792478e-05,
+        "outward_grid_flux": 0.0023434161624058974,
+        "nonlinear_lattice_torque": -0.0006935693655617289,
+        "grid_flux_fraction": 0.7769296972298596,
+        "lattice_torque_loss_fraction": 0.22994406449794136,
+        "grid_residual": -9.935628026223236e-06,
+        "grid_residual_fraction": -0.003294030568721958
+      },
+      "archive_check": {
+        "samples": 111,
+        "max_abs_core_J_error": 1.794120407794253e-13,
+        "max_abs_quadrupole_error": 2.523847797419876e-11,
+        "original_core_loss": 0.0032340908759698195,
+        "original_residual_fraction": 0.2807758108553428
+      }
+    },
+    "forward": {
+      "age": 4120000,
+      "native_120_step_max_error": 6.647217443145337e-08,
+      "ring_samples": 16801,
+      "stock_samples": 16801,
+      "same_endpoint_legacy_weights": null,
+      "matched_mean": {
+        "start": 4120100.0,
+        "end": 4122082.821512489,
+        "clockwise_turns": 9.999999999999998,
+        "disks": {
+          "16": {
+            "physical_loss": 0.0032050892269133158,
+            "skew_loss": 0.0032050947054873546,
+            "ring_flux": 0.0023065402393519442,
+            "grid_out": 0.0023389594521206567,
+            "grid_torque": -0.0008671845920083874,
+            "ring_1024": 0.002306620754606469,
+            "ring_512": 0.0023073184137283064,
+            "ring_256": 0.00230746393151988,
+            "ring_half_cadence": 0.0023065519926900977,
+            "torque_half_cadence": -0.0008672396742168795,
+            "boundary_primitive_integral": -9.342838976466063e-12,
+            "skew_residual": -1.0493386416894884e-06
+          },
+          "40": {
+            "physical_loss": 0.0032051897497664683,
+            "skew_loss": 0.0032051908920456285,
+            "ring_flux": 0.0023147510402013708,
+            "grid_out": 0.0023390553549796724,
+            "grid_torque": -0.0008671846815670486,
+            "ring_1024": 0.0023164514462925274,
+            "ring_512": 0.0023112296964796584,
+            "ring_256": 0.002326986213550987,
+            "ring_half_cadence": 0.002314749453383439,
+            "torque_half_cadence": -0.0008672397636219032,
+            "boundary_primitive_integral": -2.0409610348716865e-13,
+            "skew_residual": -1.0491445010925521e-06
+          }
+        },
+        "core_loss": 0.0032050892269133158,
+        "shell_change": -1.0052285315254039e-07,
+        "outward_ring_flux": 0.0023147510402013708,
+        "stress_gap": 0.0008904387095650976,
+        "stress_gap_fraction": 0.277820256012854,
+        "skew_core_loss": 0.0032050947054873546,
+        "skew_shell_change": -9.618655827381417e-08,
+        "outward_grid_flux": 0.0023390553549796724,
+        "nonlinear_lattice_torque": -0.0008671846815670486,
+        "grid_flux_fraction": 0.7297928984672559,
+        "lattice_torque_loss_fraction": 0.2705644485582175,
+        "grid_residual": -1.0491445010925521e-06,
+        "grid_residual_fraction": -0.0003273365056253535
+      },
+      "shorter_mean": {
+        "start": 4120100.0,
+        "end": 4122082.821512489,
+        "clockwise_turns": 9.999999999999998,
+        "disks": {
+          "16": {
+            "physical_loss": 0.003205169773915273,
+            "skew_loss": 0.0032051682939640003,
+            "ring_flux": 0.002306625596699222,
+            "grid_out": 0.002339026922611781,
+            "grid_torque": -0.0008673225747309206,
+            "ring_1024": 0.0023067060947216185,
+            "ring_512": 0.002307403747997518,
+            "ring_256": 0.0023075493114905264,
+            "ring_half_cadence": 0.0023066284022543945,
+            "torque_half_cadence": -0.0008673166025946326,
+            "boundary_primitive_integral": -9.343033769618905e-12,
+            "skew_residual": -1.1812033787013052e-06
+          },
+          "40": {
+            "physical_loss": 0.0032052052314410773,
+            "skew_loss": 0.0032052026702711345,
+            "ring_flux": 0.0023147644367566287,
+            "grid_out": 0.002339062342518055,
+            "grid_torque": -0.0008673226643076251,
+            "ring_1024": 0.002316464859923623,
+            "ring_512": 0.0023112431036511867,
+            "ring_256": 0.0023269996308762316,
+            "ring_half_cadence": 0.002314760206921802,
+            "torque_half_cadence": -0.0008673166919584681,
+            "boundary_primitive_integral": -2.0410431671838833e-13,
+            "skew_residual": -1.1823365545455882e-06
+          }
+        },
+        "core_loss": 0.003205169773915273,
+        "shell_change": -3.545752580436101e-08,
+        "outward_ring_flux": 0.0023147644367566287,
+        "stress_gap": 0.0008904407946844486,
+        "stress_gap_fraction": 0.27781392484452744,
+        "skew_core_loss": 0.0032051682939640003,
+        "skew_shell_change": -3.437630713420958e-08,
+        "outward_grid_flux": 0.002339062342518055,
+        "nonlinear_lattice_torque": -0.0008673226643076251,
+        "grid_flux_fraction": 0.7297783230050655,
+        "lattice_torque_loss_fraction": 0.27060128665972843,
+        "grid_residual": -1.1823365545455882e-06,
+        "grid_residual_fraction": -0.0003688843911167393
+      },
+      "raw_at_matched_times": {
+        "start": 4120100.0,
+        "end": 4122082.821512489,
+        "clockwise_turns": 9.999999999999998,
+        "disks": {
+          "16": {
+            "physical_loss": 0.0029998458915994064,
+            "skew_loss": 0.0030049144506234526,
+            "ring_flux": 0.0022991103868254667,
+            "grid_out": 0.0023356482080137686,
+            "grid_torque": -0.0006810075556631333,
+            "ring_1024": 0.0022991988235828323,
+            "ring_512": 0.002299912730342993,
+            "ring_256": 0.002300029331510296,
+            "ring_half_cadence": 0.002299299476497687,
+            "torque_half_cadence": -0.0007374669652431242,
+            "boundary_primitive_integral": -9.149582305218355e-12,
+            "skew_residual": -1.1741313053449274e-05
+          },
+          "40": {
+            "physical_loss": 0.003009104839915011,
+            "skew_loss": 0.0030093225829874726,
+            "ring_flux": 0.0023149928668562874,
+            "grid_out": 0.002340117630401788,
+            "grid_torque": -0.0006810076453036135,
+            "ring_1024": 0.0023166824752568916,
+            "ring_512": 0.0023114637167274683,
+            "ring_256": 0.002327217611060361,
+            "ring_half_cadence": 0.002314399087371068,
+            "torque_half_cadence": -0.0007374670546024225,
+            "boundary_primitive_integral": -2.0344179991894813e-13,
+            "skew_residual": -1.1802692717929018e-05
+          }
+        },
+        "core_loss": 0.0029998458915994064,
+        "shell_change": -9.258948315604698e-06,
+        "outward_ring_flux": 0.0023149928668562874,
+        "stress_gap": 0.0006941119730587237,
+        "stress_gap_fraction": 0.23138254368415206,
+        "skew_core_loss": 0.0030049144506234526,
+        "skew_shell_change": -4.408132364019934e-06,
+        "outward_grid_flux": 0.002340117630401788,
+        "nonlinear_lattice_torque": -0.0006810076453036135,
+        "grid_flux_fraction": 0.7787634785796534,
+        "lattice_torque_loss_fraction": 0.22663129233589982,
+        "grid_residual": -1.1802692717929018e-05,
+        "grid_residual_fraction": -0.003927796585184055
+      },
+      "raw_first_ten_turns": {
+        "start": 4120000,
+        "end": 4121982.8147965837,
+        "clockwise_turns": 10.0,
+        "disks": {
+          "16": {
+            "physical_loss": 0.003233167927588987,
+            "skew_loss": 0.0032318037706398073,
+            "ring_flux": 0.002317996412185017,
+            "grid_out": 0.002347277342995305,
+            "grid_torque": -0.000889759772412749,
+            "ring_1024": 0.00231806928554026,
+            "ring_512": 0.0023187503251227643,
+            "ring_256": 0.002318922205616563,
+            "ring_half_cadence": 0.0023160219446299118,
+            "torque_half_cadence": -0.0009127909391933062,
+            "boundary_primitive_integral": -9.45080888066391e-12,
+            "skew_residual": -5.233344768246716e-06
+          },
+          "40": {
+            "physical_loss": 0.00321946169530829,
+            "skew_loss": 0.003220811193357598,
+            "ring_flux": 0.0023127157143504624,
+            "grid_out": 0.002336724492350847,
+            "grid_torque": -0.0008897598619081619,
+            "ring_1024": 0.0023144153435529216,
+            "ring_512": 0.0023091902524579504,
+            "ring_256": 0.002324955806383816,
+            "ring_half_cadence": 0.0023133936407678927,
+            "torque_half_cadence": -0.0009127910286880089,
+            "boundary_primitive_integral": -2.0450449966337022e-13,
+            "skew_residual": -5.673160901410886e-06
+          }
+        },
+        "core_loss": 0.003233167927588987,
+        "shell_change": 1.3706232280696895e-05,
+        "outward_ring_flux": 0.0023127157143504624,
+        "stress_gap": 0.0009067459809578276,
+        "stress_gap_fraction": 0.28045124820782175,
+        "skew_core_loss": 0.0032318037706398073,
+        "skew_shell_change": 1.0992577282209481e-05,
+        "outward_grid_flux": 0.002336724492350847,
+        "nonlinear_lattice_torque": -0.0008897598619081619,
+        "grid_flux_fraction": 0.7230403385191423,
+        "lattice_torque_loss_fraction": 0.27531370251852083,
+        "grid_residual": -5.673160901410886e-06,
+        "grid_residual_fraction": -0.0017554162641154904
+      }
+    }
+  },
+  "native_audit": {
+    "historical": {
+      "steps": [
+        0,
+        13,
+        47,
+        91,
+        120,
+        230,
+        360
+      ],
+      "radii": [
+        16,
+        40
+      ],
+      "initial_max_discrepancy_by_quantity": [
+        1.3944401189291966e-13,
+        1.3855583347321954e-13,
+        6.659567848891178e-16,
+        4.553553443597397e-13,
+        2.162673325314542e-16
+      ],
+      "quantity_order": [
+        "K",
+        "Kskew",
+        "Fgrid",
+        "nonlinear_torque",
+        "boundary_primitive"
+      ],
+      "one_step_max_absolute_residual_by_radius": [
+        1.3692016541822644e-15,
+        2.5000109675574894e-15
+      ]
+    },
+    "forward": {
+      "steps": [
+        0,
+        13,
+        47,
+        91,
+        120,
+        230,
+        360
+      ],
+      "radii": [
+        16,
+        40
+      ],
+      "initial_max_discrepancy_by_quantity": [
+        7.460698725481052e-14,
+        7.638334409421077e-14,
+        1.8817141855115294e-15,
+        4.800315960701296e-14,
+        6.838632868619989e-16
+      ],
+      "quantity_order": [
+        "K",
+        "Kskew",
+        "Fgrid",
+        "nonlinear_torque",
+        "boundary_primitive"
+      ],
+      "one_step_max_absolute_residual_by_radius": [
+        5.027997739296894e-15,
+        4.365662020257288e-15
+      ]
+    }
+  }
+}

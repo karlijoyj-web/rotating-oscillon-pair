@@ -1,0 +1,427 @@
+[
+  {
+    "case": "impact-minus",
+    "offset": 11.7711,
+    "speed": 0.123,
+    "phase_deg": 0,
+    "prediction": "rotating capture, late leaves",
+    "outcome": "escape",
+    "launch_energy": 1100.4259450903965,
+    "launch_signed_spin": -796.4121761171233,
+    "moving_energy_fraction": 5.640656294425012e-05,
+    "moving_spin": 0.007161366573923912,
+    "moving_spin_fraction": -8.992035517134955e-06,
+    "fixed_energy_fraction": 5.640656294425012e-05,
+    "fixed_spin": 0.007161366573924701,
+    "fixed_spin_fraction": -8.992035517135946e-06,
+    "surviving_energy_fraction": 0.0018503680633222325,
+    "surviving_spin_fraction": -0.0009163179572789483,
+    "mean_R80": 75.73960396039605,
+    "compact_time_fraction": 0.0,
+    "signed_turns": -0.07783232393758474,
+    "direction_consistency": 0.14385195949996876,
+    "median_ellipticity": 0.4072728787384619,
+    "bar_time_fraction": 1.0,
+    "peak_outside24_fraction": 0.9923427909151068,
+    "first_outside60": 570.0,
+    "max_centroid_distance": 5.2618964087734945e-06,
+    "native_step_max_error": 2.5602611541941656e-07,
+    "phases": [
+      {
+        "window": [
+          1680,
+          2000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.019253365478134644,
+          0.016476876479816282
+        ],
+        "swing_deg": [
+          2.5816838579647903,
+          7.011713026189319
+        ],
+        "twofold_phase_fraction": [
+          0.9985616081058882,
+          0.9908143800079614
+        ],
+        "diagonal_error_deg": [
+          28.078172536583963,
+          27.370866405145335
+        ]
+      },
+      {
+        "window": [
+          4680,
+          5000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.0003297575359604764,
+          0.00038402623654253067
+        ],
+        "swing_deg": [
+          20.712815305877726,
+          58.95885463009171
+        ],
+        "twofold_phase_fraction": [
+          0.9454229814532129,
+          0.8695933103487995
+        ],
+        "diagonal_error_deg": [
+          35.14817470457504,
+          34.71910609454147
+        ]
+      }
+    ],
+    "endpoint_Ebox_Jbox_E16_J16_error": [
+      1.1111822573184327e-10,
+      1.5556556043350156e-11,
+      -8.673617379884035e-17,
+      -2.2551405187698492e-17
+    ],
+    "recording_sha256": "9a8b7e638c61837f4fe99edf6fb60e58963017266b93e069605198af1a260aef",
+    "early_leaves": "unresolved",
+    "late_leaves": "unresolved"
+  },
+  {
+    "case": "impact-plus",
+    "offset": 12.0089,
+    "speed": 0.123,
+    "phase_deg": 0,
+    "prediction": "escape, no resolved late leaves",
+    "outcome": "escape",
+    "launch_energy": 1100.4276478116326,
+    "launch_signed_spin": -812.5029265173557,
+    "moving_energy_fraction": 4.6994643433319304e-05,
+    "moving_spin": -0.00443969118593228,
+    "moving_spin_fraction": 5.464215624382055e-06,
+    "fixed_energy_fraction": 4.6994643433319304e-05,
+    "fixed_spin": -0.004439691185932269,
+    "fixed_spin_fraction": 5.4642156243820416e-06,
+    "surviving_energy_fraction": 0.00187989035297108,
+    "surviving_spin_fraction": -0.0006654902501002925,
+    "mean_R80": 74.00594059405941,
+    "compact_time_fraction": 0.0,
+    "signed_turns": -0.1373335176930489,
+    "direction_consistency": 0.27218350372172656,
+    "median_ellipticity": 0.27906863489693484,
+    "bar_time_fraction": 1.0,
+    "peak_outside24_fraction": 0.9981558986109219,
+    "first_outside60": 430.0,
+    "max_centroid_distance": 1.4946676987571494e-06,
+    "native_step_max_error": 2.574494519791415e-07,
+    "phases": [
+      {
+        "window": [
+          1680,
+          2000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.030120806256794197,
+          0.027072168775105238
+        ],
+        "swing_deg": [
+          1.0808447356258526,
+          2.563599061632776
+        ],
+        "twofold_phase_fraction": [
+          0.9993167191042901,
+          0.99650683024504
+        ],
+        "diagonal_error_deg": [
+          15.690810262914788,
+          15.08308359591423
+        ]
+      },
+      {
+        "window": [
+          4680,
+          5000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.0007918006275549459,
+          0.0008195289453336706
+        ],
+        "swing_deg": [
+          5.857105829612486,
+          16.367114139385535
+        ],
+        "twofold_phase_fraction": [
+          0.9861844862654556,
+          0.8916645319997114
+        ],
+        "diagonal_error_deg": [
+          42.136446016817125,
+          41.23352362119763
+        ]
+      }
+    ],
+    "endpoint_Ebox_Jbox_E16_J16_error": [
+      8.630607339910057e-11,
+      -2.1860901977532876e-11,
+      1.942890293094024e-16,
+      -7.589415207398531e-18
+    ],
+    "recording_sha256": "106a7afb0a2f491624e3adb198e7b2cb018cc3408ec0dcb34cbaa489a90e0207",
+    "early_leaves": "unresolved",
+    "late_leaves": "unresolved"
+  },
+  {
+    "case": "speed-minus",
+    "offset": 11.89,
+    "speed": 0.12177,
+    "phase_deg": 0,
+    "prediction": "rotating capture, late leaves",
+    "outcome": "escape",
+    "launch_energy": 1100.2520500736018,
+    "launch_signed_spin": -796.2888304116333,
+    "moving_energy_fraction": 1.2953570314759175e-05,
+    "moving_spin": 0.003125145059585382,
+    "moving_spin_fraction": -3.924637568970885e-06,
+    "fixed_energy_fraction": 1.2953570314759175e-05,
+    "fixed_spin": 0.003125145059585396,
+    "fixed_spin_fraction": -3.924637568970903e-06,
+    "surviving_energy_fraction": 0.0010862807217014697,
+    "surviving_spin_fraction": -7.525737021380155e-05,
+    "mean_R80": 67.54851485148515,
+    "compact_time_fraction": 0.0,
+    "signed_turns": 0.06602432907586166,
+    "direction_consistency": 0.1350074986211328,
+    "median_ellipticity": 0.2260185040333949,
+    "bar_time_fraction": 0.9900990099009901,
+    "peak_outside24_fraction": 0.9938976298029256,
+    "first_outside60": 620.0,
+    "max_centroid_distance": 2.9393454890336464e-06,
+    "native_step_max_error": 2.5812231907451633e-07,
+    "phases": [
+      {
+        "window": [
+          1680,
+          2000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.031709870993683414,
+          0.030767073640934214
+        ],
+        "swing_deg": [
+          1.0232532269969619,
+          2.182392661533877
+        ],
+        "twofold_phase_fraction": [
+          0.9998577470982669,
+          0.9993091687075778
+        ],
+        "diagonal_error_deg": [
+          17.663346914959423,
+          17.746584354135752
+        ]
+      },
+      {
+        "window": [
+          4680,
+          5000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.000987158920777361,
+          0.000994082263024584
+        ],
+        "swing_deg": [
+          9.42487430587592,
+          20.79146935749237
+        ],
+        "twofold_phase_fraction": [
+          0.9993126044946993,
+          0.9970613569048786
+        ],
+        "diagonal_error_deg": [
+          31.80747422875233,
+          31.8273263468233
+        ]
+      }
+    ],
+    "endpoint_Ebox_Jbox_E16_J16_error": [
+      5.481093356962674e-11,
+      -1.930780535452925e-11,
+      9.194034422677078e-17,
+      -8.673617379884035e-18
+    ],
+    "recording_sha256": "245e4b6eb1b31f1ea288b9ba7babbc2cfde8ed4bac4600265074e05f330ac28c",
+    "early_leaves": "unresolved",
+    "late_leaves": "unresolved"
+  },
+  {
+    "case": "speed-plus",
+    "offset": 11.89,
+    "speed": 0.12423,
+    "phase_deg": 0,
+    "prediction": "escape, no resolved late leaves",
+    "outcome": "escape",
+    "launch_energy": 1100.5920770950986,
+    "launch_signed_spin": -812.6217390161095,
+    "moving_energy_fraction": 8.12514869365592e-06,
+    "moving_spin": -0.002125820803816953,
+    "moving_spin_fraction": 2.616002872862857e-06,
+    "fixed_energy_fraction": 8.12514869365592e-06,
+    "fixed_spin": -0.002125820803816974,
+    "fixed_spin_fraction": 2.6160028728628825e-06,
+    "surviving_energy_fraction": 0.0012072749042641817,
+    "surviving_spin_fraction": 1.5378530753084417e-05,
+    "mean_R80": 67.88514851485147,
+    "compact_time_fraction": 0.0,
+    "signed_turns": 0.36394331377217404,
+    "direction_consistency": 0.7353206126448502,
+    "median_ellipticity": 0.48134936518772065,
+    "bar_time_fraction": 1.0,
+    "peak_outside24_fraction": 0.9946091900757935,
+    "first_outside60": 490.0,
+    "max_centroid_distance": 2.034357894562387e-06,
+    "native_step_max_error": 2.5277310289339994e-07,
+    "phases": [
+      {
+        "window": [
+          1680,
+          2000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.02664742383104724,
+          0.025842982239104
+        ],
+        "swing_deg": [
+          1.1129963682137611,
+          2.3653006047878278
+        ],
+        "twofold_phase_fraction": [
+          0.9997905821121825,
+          0.9989773402169754
+        ],
+        "diagonal_error_deg": [
+          33.263137017242165,
+          33.708948832099274
+        ]
+      },
+      {
+        "window": [
+          4680,
+          5000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.001916767527264781,
+          0.001904789790420373
+        ],
+        "swing_deg": [
+          2.292865352276549,
+          5.170870315140718
+        ],
+        "twofold_phase_fraction": [
+          0.9999353610340427,
+          0.9997004439948869
+        ],
+        "diagonal_error_deg": [
+          43.04843555445683,
+          43.050558428312236
+        ]
+      }
+    ],
+    "endpoint_Ebox_Jbox_E16_J16_error": [
+      1.294186979805545e-11,
+      -1.0847225895282975e-12,
+      -1.1449174941446927e-16,
+      -2.168404344971009e-18
+    ],
+    "recording_sha256": "14ec2880b2c28b58acfda1dd214ecce95b61b5fe0297cba918c9c9cc521f8f84",
+    "early_leaves": "unresolved",
+    "late_leaves": "unresolved"
+  },
+  {
+    "case": "phase-five",
+    "offset": 11.89,
+    "speed": 0.123,
+    "phase_deg": 5,
+    "prediction": "rotating capture, late leaves",
+    "outcome": "escape",
+    "launch_energy": 1100.420307307777,
+    "launch_signed_spin": -804.4536942184526,
+    "moving_energy_fraction": 1.218055197678423e-05,
+    "moving_spin": -0.002877025700606274,
+    "moving_spin_fraction": 3.576372041403052e-06,
+    "fixed_energy_fraction": 1.234066975894139e-05,
+    "fixed_spin": -0.002941937614905955,
+    "fixed_spin_fraction": 3.6570627197680074e-06,
+    "surviving_energy_fraction": 0.0006163437333957201,
+    "surviving_spin_fraction": -1.9138005845649403e-05,
+    "mean_R80": 69.57920792079209,
+    "compact_time_fraction": 0.0,
+    "signed_turns": -0.0913774620445184,
+    "direction_consistency": 0.2572887406455039,
+    "median_ellipticity": 0.30340800065722195,
+    "bar_time_fraction": 1.0,
+    "peak_outside24_fraction": 0.9923631699762047,
+    "first_outside60": 760.0,
+    "max_centroid_distance": 40.66351899155861,
+    "native_step_max_error": 2.751559669000869e-07,
+    "phases": [
+      {
+        "window": [
+          1680,
+          2000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.02710376987879813,
+          0.0265902691103021
+        ],
+        "swing_deg": [
+          0.7554411116545058,
+          1.7116884840203617
+        ],
+        "twofold_phase_fraction": [
+          0.006688735437917519,
+          0.01513051037892455
+        ],
+        "diagonal_error_deg": [
+          39.66839570685919,
+          40.48854936885645
+        ]
+      },
+      {
+        "window": [
+          4680,
+          5000
+        ],
+        "status": "unresolved",
+        "amplitude": [
+          0.0006434989354831429,
+          0.0006214925178403383
+        ],
+        "swing_deg": [
+          3.7471492797807615,
+          8.419247746296051
+        ],
+        "twofold_phase_fraction": [
+          0.11188940579307437,
+          0.1946774411226264
+        ],
+        "diagonal_error_deg": [
+          22.77500300655943,
+          22.723468582769748
+        ]
+      }
+    ],
+    "endpoint_Ebox_Jbox_E16_J16_error": [
+      6.612599356969895e-12,
+      7.107831684338706e-12,
+      -4.336808689942018e-17,
+      -3.2526065174565133e-18
+    ],
+    "recording_sha256": "2b20788b199fa2d71edefd8ef6937bffefdbf3436e13b202e8dc6c737deceab1",
+    "early_leaves": "unresolved",
+    "late_leaves": "unresolved"
+  }
+]

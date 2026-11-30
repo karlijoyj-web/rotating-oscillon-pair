@@ -1,0 +1,279 @@
+{
+ "mark": 80000,
+ "units_listened": 320.0,
+ "centre_cell": [
+  0.06666666666666667,
+  0.06666666666666667
+ ],
+ "swing_centre": 3.0692145824432373,
+ "swing_largest": 3.071485996246338,
+ "swing_largest_at_radius": 1.8306040290327976,
+ "centre_over_largest": 0.9992604837509022,
+ "sharp_cut_largest_abs_q": 3.021348439650238,
+ "pitch_centre": 1.6723535642537812,
+ "turning": -0.02977214979070674,
+ "lap": 211.04237857693627,
+ "long_over_short": 1.7864983347982109,
+ "half_length_rms": 3.172606074342818,
+ "half_width_rms": 1.7757634432390472,
+ "strongest_line": {
+  "centre": 1.6733195616718533,
+  "3 right": 1.6731930351821296,
+  "3 up": 1.6734525191719691,
+  "5 right": 1.6723409395723745
+ },
+ "moment": 80160.0,
+ "lead_peak_to_peak_inside_half": 0.7101837659139105,
+ "long_axis_degrees_at_moment": -22.768424640181617,
+ "round_the_centre": {
+  "1.0": {
+   "winding": 0.0,
+   "fold_sizes_0_to_6": [
+    9.611189705629124e-05,
+    2.7003972713327974e-05,
+    0.014952502024802439,
+    3.102923947190433e-05,
+    4.685348639126448e-05,
+    3.660097770120821e-05,
+    1.0132713461533324e-05
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.029905004049604878,
+   "leaf_off_long_axis_degrees": 44.98749571844555,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.988791946059153
+  },
+  "2.0": {
+   "winding": -0.0,
+   "fold_sizes_0_to_6": [
+    0.00010686757004865581,
+    1.3233890282132009e-05,
+    0.059279748482086295,
+    1.2778033033920922e-05,
+    0.0006995541294515872,
+    1.0325020064165971e-05,
+    1.2949308536365342e-05
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.11855949696417259,
+   "leaf_off_long_axis_degrees": 44.972780966342356,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.9329943238305961
+  },
+  "3.0": {
+   "winding": -0.0,
+   "fold_sizes_0_to_6": [
+    0.00013881122832793105,
+    1.1103177420983241e-05,
+    0.1308623389851185,
+    1.058065995432064e-05,
+    0.0031224813641176057,
+    1.2178227860213048e-05,
+    0.0001015321225985613
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.261724677970237,
+   "leaf_off_long_axis_degrees": 44.96962191322464,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.7645593994576106
+  }
+ },
+ "rings": {
+  "2": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.850436616134083,
+    "power": 0.0006279065937249073,
+    "can_leave": true,
+    "spin_flux_estimate": 0.01293247530456511
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8502459928431998,
+    "power": 0.000545522269737842,
+    "can_leave": true,
+    "spin_flux_estimate": 0.014952170507717933
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8501330696113854,
+    "power": 0.0004905139103624428,
+    "can_leave": true,
+    "spin_flux_estimate": 0.016786409450614718
+   }
+  },
+  "4": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.7911350181556993,
+    "power": 0.01677043064124409,
+    "can_leave": false,
+    "spin_flux_estimate": 0.0
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.7910729825926706,
+    "power": 0.000476064549068173,
+    "can_leave": false,
+    "spin_flux_estimate": 0.0
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8503359113738906,
+    "power": 0.00011135064338985338,
+    "can_leave": true,
+    "spin_flux_estimate": 0.007636917464755751
+   }
+  },
+  "6": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.8501970089517954,
+    "power": 0.6959355840761599,
+    "can_leave": true,
+    "spin_flux_estimate": 42.89716660633305
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8501977413723192,
+    "power": 0.4776702564649732,
+    "can_leave": true,
+    "spin_flux_estimate": 39.25813937885201
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8501951993998016,
+    "power": 0.3664280525967554,
+    "can_leave": true,
+    "spin_flux_estimate": 37.64342170041077
+   }
+  },
+  "8": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.910136163480438,
+    "power": 0.03365812005279536,
+    "can_leave": true,
+    "spin_flux_estimate": 4.130959909536236
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.9092899080729793,
+    "power": 0.02419893659923517,
+    "can_leave": true,
+    "spin_flux_estimate": 3.9443156824722645
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.9088177572330196,
+    "power": 0.019114148547612664,
+    "can_leave": true,
+    "spin_flux_estimate": 3.8857295256900244
+   }
+  },
+  "10": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.8506527742097145,
+    "power": 0.0012048022308116324,
+    "can_leave": true,
+    "spin_flux_estimate": 0.12434086569252695
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.9693029612749962,
+    "power": 0.0004821147546928848,
+    "can_leave": true,
+    "spin_flux_estimate": 0.12324326669784187
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8495418893915614,
+    "power": 0.0007976761341020273,
+    "can_leave": true,
+    "spin_flux_estimate": 0.13567256910138936
+   }
+  },
+  "12": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.8502363078298356,
+    "power": 0.00010015120275534418,
+    "can_leave": true,
+    "spin_flux_estimate": 0.012351451682800742
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8502006196603595,
+    "power": 0.0012465484954461274,
+    "can_leave": true,
+    "spin_flux_estimate": 0.20490535549664013
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.850063394555239,
+    "power": 9.436565914973589e-05,
+    "can_leave": true,
+    "spin_flux_estimate": 0.01936268435290465
+   }
+  }
+ },
+ "spin_share_by_fold": {
+  "24.0": {
+   "2": 0.00027412233406346327,
+   "4": 0.0,
+   "6": 0.9092668772146324,
+   "8": 0.08756161103396329,
+   "10": 0.002635582710996971,
+   "12": 0.00026180670634385467
+  },
+  "32.0": {
+   "2": 0.000343368461246439,
+   "4": 0.0,
+   "6": 0.9015418131405475,
+   "8": 0.0905790638129505,
+   "10": 0.0028302145714014597,
+   "12": 0.004705540013854098
+  },
+  "40.0": {
+   "2": 0.0004024686876044131,
+   "4": 0.00018310170250678074,
+   "6": 0.9025335985801897,
+   "8": 0.09316372671541819,
+   "10": 0.0032528672072964135,
+   "12": 0.00046423710698458297
+  }
+ },
+ "seed_swing_centre": 3.1020521617260517,
+ "seed_table_first_radius": 0.05,
+ "calls": {
+  "C1 the middle is full": {
+   "held": true,
+   "reading": "centre swing 3.069 is 99.9% of the largest, 3.071 at radius 1.83"
+  },
+  "C2 no fuller than one bubble": {
+   "held": true,
+   "reading": "centre swing 3.069 against the seed's 3.102: -1.1%"
+  },
+  "C3 it hums lower": {
+   "held": true,
+   "reading": "pitch at the centre 1.6724 (called 1.672 to 1.681; seed 1.6845)"
+  },
+  "C4 nearly in step, four leaves": {
+   "held": true,
+   "reading": "lead 0.710 rad peak to peak inside half strength; at radius 2 the largest fold is 2, winding -0.0, leaves 45 degrees off the long axis"
+  },
+  "C5a sixfold is the strongest that leaves": {
+   "held": true,
+   "reading": "spin shares at radius 40: 2-fold 0.0%, 4-fold 0.0%, 6-fold 90.3%, 8-fold 9.3%, 10-fold 0.3%, 12-fold 0.0%"
+  },
+  "C5b sixfold pitch is hum + 6 x turning": {
+   "held": true,
+   "reading": "sixfold pitch at radius 40 is 1.8502; hum + 6 x turning is 1.8510"
+  },
+  "C5c the fourfold door is shut": {
+   "held": true,
+   "reading": "from radius 24 to 32 the fourfold keeps 2.8% of its power (pitch 1.7911) and the sixfold keeps 68.6%"
+  }
+ }
+}

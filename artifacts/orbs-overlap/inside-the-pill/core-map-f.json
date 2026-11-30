@@ -1,0 +1,20 @@
+{
+  "grid": "f",
+  "age": 80000,
+  "first": 3.0298329990800443,
+  "last": 21.815362646347058,
+  "complete_beats": 5,
+  "center_energy_density": 12.821214640607781,
+  "positive_x_peak_xy": [
+    2.2499999999999636,
+    -2.842170943040401e-14
+  ],
+  "negative_x_peak_xy": [
+    -2.2500000000000204,
+    -2.842170943040401e-14
+  ],
+  "center_over_peak": 0.9958965437904098,
+  "maximum_energy_density": 12.874042711113228,
+  "plot_grid_spacing": 0.05,
+  "native_dx": 0.13333333333333333
+}

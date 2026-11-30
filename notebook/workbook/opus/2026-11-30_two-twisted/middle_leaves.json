@@ -1,0 +1,522 @@
+{
+ "1000": {
+  "mark": 1000,
+  "pitch": 1.6571579015183087,
+  "turning_mean": -0.02356730147569485,
+  "lap_mean": 266.6060564320224,
+  "moments": [
+   {
+    "t": 1080.0,
+    "rule_1_slope": 0.9780790003551061,
+    "rule_1_correlation": 0.999854656839845,
+    "turning_here": -0.02648397361639289,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.3563198512168297,
+      "c_measured_turning_mean": 1.5241770124620249,
+      "c_from_shape": 1.2315352260664494,
+      "falloff_along": -0.015652264449639353,
+      "falloff_across": 0.15085643804823667,
+      "even_part_of_lead": 7.03469687882291e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.357054982993444,
+      "c_measured_turning_mean": 1.5250031236142287,
+      "c_from_shape": 1.2530958041971316,
+      "falloff_along": -0.01608998028734916,
+      "falloff_across": 0.14323535386151526,
+      "even_part_of_lead": 0.00011183446642923194
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.350494442985388,
+      "c_measured_turning_mean": 1.5176306559321806,
+      "c_from_shape": 1.3193064206055305,
+      "falloff_along": -0.016146004220149487,
+      "falloff_across": 0.11727772709330883,
+      "even_part_of_lead": 0.00020405389959997182
+     }
+    }
+   },
+   {
+    "t": 1160.0,
+    "rule_1_slope": 0.9764180405555788,
+    "rule_1_correlation": 0.9998751478245693,
+    "turning_here": -0.022313070441162867,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.1828734071375957,
+      "c_measured_turning_mean": 1.1199219258793531,
+      "c_from_shape": 1.2130608131813239,
+      "falloff_along": -0.01513160461293689,
+      "falloff_across": 0.15717184549063642,
+      "even_part_of_lead": -0.0004125927095569651
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.1829915958932424,
+      "c_measured_turning_mean": 1.1200338247334845,
+      "c_from_shape": 1.2299894755618255,
+      "falloff_along": -0.01523419879933071,
+      "falloff_across": 0.14771155466195127,
+      "even_part_of_lead": -0.0004176162805565962
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.1819588126785427,
+      "c_measured_turning_mean": 1.1190560053321494,
+      "c_from_shape": 1.2927182808431479,
+      "falloff_along": -0.015064306535108698,
+      "falloff_across": 0.1179913016767675,
+      "even_part_of_lead": -0.0004380352881722064
+     }
+    }
+   },
+   {
+    "t": 1240.0,
+    "rule_1_slope": 0.9769937287884869,
+    "rule_1_correlation": 0.9998742241864533,
+    "turning_here": -0.022000401269961976,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.1697535041361216,
+      "c_measured_turning_mean": 1.0919810443499254,
+      "c_from_shape": 1.2088071425719482,
+      "falloff_along": -0.014924943329938952,
+      "falloff_across": 0.1578792804862582,
+      "even_part_of_lead": -0.00015321714854414983
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.1704459864084915,
+      "c_measured_turning_mean": 1.0926274861107774,
+      "c_from_shape": 1.2270680681703796,
+      "falloff_along": -0.01505324534816109,
+      "falloff_across": 0.14764119987170043,
+      "even_part_of_lead": -0.00014874455865102748
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.1685644480419857,
+      "c_measured_turning_mean": 1.090871044071342,
+      "c_from_shape": 1.2849555789490477,
+      "falloff_along": -0.014841855521559567,
+      "falloff_across": 0.11901146382540964,
+      "even_part_of_lead": -0.00014241857106012112
+     }
+    }
+   }
+  ]
+ },
+ "20000": {
+  "mark": 20000,
+  "pitch": 1.66148489612683,
+  "turning_mean": -0.026555343202292123,
+  "lap_mean": 236.60719649962022,
+  "moments": [
+   {
+    "t": 20080.0,
+    "rule_1_slope": 0.9814054201444613,
+    "rule_1_correlation": 0.9999251300114146,
+    "turning_here": -0.026519965618315357,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.058030647707844,
+      "c_measured_turning_mean": 1.0566211171360063,
+      "c_from_shape": 1.1181624382759596,
+      "falloff_along": -0.004808021108301514,
+      "falloff_across": 0.08618787715143325,
+      "even_part_of_lead": -1.959983377937402e-06
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.0557345531266973,
+      "c_measured_turning_mean": 1.0543280814601144,
+      "c_from_shape": 1.119130293024701,
+      "falloff_along": -0.005124693447782938,
+      "falloff_across": 0.09115979531260193,
+      "even_part_of_lead": 2.122636137402538e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.0489305081115534,
+      "c_measured_turning_mean": 1.047533100936138,
+      "c_from_shape": 1.132989992085201,
+      "falloff_along": -0.005624042309192736,
+      "falloff_across": 0.0902024714227107,
+      "even_part_of_lead": 4.1110975266874655e-06
+     }
+    }
+   },
+   {
+    "t": 20160.0,
+    "rule_1_slope": 0.9805861632473128,
+    "rule_1_correlation": 0.9999376400860797,
+    "turning_here": -0.026534149491152237,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.0555965026139054,
+      "c_measured_turning_mean": 1.0547540353489846,
+      "c_from_shape": 1.118419240987193,
+      "falloff_along": -0.0047744024132780356,
+      "falloff_across": 0.08540998787179965,
+      "even_part_of_lead": 2.039010677855682e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.0541407818942583,
+      "c_measured_turning_mean": 1.0532994764341086,
+      "c_from_shape": 1.1180165120042636,
+      "falloff_along": -0.005070307462510199,
+      "falloff_across": 0.0909956983489485,
+      "even_part_of_lead": 2.057241031432587e-05
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.0463980105788897,
+      "c_measured_turning_mean": 1.0455628845929585,
+      "c_from_shape": 1.1304871472860236,
+      "falloff_along": -0.005520574036513696,
+      "falloff_across": 0.09013540624543273,
+      "even_part_of_lead": 2.3682709452502518e-05
+     }
+    }
+   },
+   {
+    "t": 20240.0,
+    "rule_1_slope": 0.9812082373657146,
+    "rule_1_correlation": 0.9999283213262143,
+    "turning_here": -0.026588193474778445,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 1.0530870331620812,
+      "c_measured_turning_mean": 1.0543897538886657,
+      "c_from_shape": 1.1175978236318367,
+      "falloff_along": -0.004753036465033205,
+      "falloff_across": 0.08558848593582497,
+      "even_part_of_lead": 1.3715197246379901e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 1.0507610053768615,
+      "c_measured_turning_mean": 1.0520608486920724,
+      "c_from_shape": 1.118099011562729,
+      "falloff_along": -0.00505156750998571,
+      "falloff_across": 0.09059957410447864,
+      "even_part_of_lead": 7.925023586079043e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 1.044230755954057,
+      "c_measured_turning_mean": 1.0455225210278645,
+      "c_from_shape": 1.1307420462534896,
+      "falloff_along": -0.00551094392631335,
+      "falloff_across": 0.08981349362984849,
+      "even_part_of_lead": 3.721851525512361e-06
+     }
+    }
+   }
+  ]
+ },
+ "40000": {
+  "mark": 40000,
+  "pitch": 1.6673143960408845,
+  "turning_mean": -0.0285362887325209,
+  "lap_mean": 220.18228670426438,
+  "moments": [
+   {
+    "t": 40080.0,
+    "rule_1_slope": 0.9842037029945846,
+    "rule_1_correlation": 0.9999585125710923,
+    "turning_here": -0.028493497710107896,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.8505291632103186,
+      "c_measured_turning_mean": 0.8492537691733788,
+      "c_from_shape": 1.0969255569956964,
+      "falloff_along": -0.002132130210364656,
+      "falloff_across": 0.04612734213283688,
+      "even_part_of_lead": -1.2718750471244823e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.8476242537478783,
+      "c_measured_turning_mean": 0.8463532157099641,
+      "c_from_shape": 1.0835092687901917,
+      "falloff_along": -0.0021234595510293023,
+      "falloff_across": 0.0529791210073466,
+      "even_part_of_lead": -9.820584370283077e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.8385221830519236,
+      "c_measured_turning_mean": 0.8372647938425172,
+      "c_from_shape": 1.0601143781085178,
+      "falloff_along": -0.0018626375125727433,
+      "falloff_across": 0.06383242148705988,
+      "even_part_of_lead": -1.7440412044801568e-05
+     }
+    }
+   },
+   {
+    "t": 40160.0,
+    "rule_1_slope": 0.9848655078729404,
+    "rule_1_correlation": 0.9999707398192589,
+    "turning_here": -0.028561907395093334,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.8477938666686705,
+      "c_measured_turning_mean": 0.8485549798325,
+      "c_from_shape": 1.0928876128629017,
+      "falloff_along": -0.002022618730474738,
+      "falloff_across": 0.04557242409494339,
+      "even_part_of_lead": -2.854908124513486e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.8453828776569515,
+      "c_measured_turning_mean": 0.846141826337707,
+      "c_from_shape": 1.077657923211557,
+      "falloff_along": -0.0019764354781283237,
+      "falloff_across": 0.05287749995146196,
+      "even_part_of_lead": -2.7369649855325112e-05
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.8359295169513796,
+      "c_measured_turning_mean": 0.836679978808205,
+      "c_from_shape": 1.0528577108435553,
+      "falloff_along": -0.0016392630038929278,
+      "falloff_across": 0.06366476421202175,
+      "even_part_of_lead": -2.3202560114888443e-05
+     }
+    }
+   },
+   {
+    "t": 40240.0,
+    "rule_1_slope": 0.9841920323576838,
+    "rule_1_correlation": 0.9999640092137038,
+    "turning_here": -0.02859049458537728,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.8473012033232307,
+      "c_measured_turning_mean": 0.8489106867701804,
+      "c_from_shape": 1.0893407829706396,
+      "falloff_along": -0.0019557781707593017,
+      "falloff_across": 0.045738205539949325,
+      "even_part_of_lead": 1.788251669267854e-06
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.8441999292350983,
+      "c_measured_turning_mean": 0.8458035216845023,
+      "c_from_shape": 1.0759613033765323,
+      "falloff_along": -0.0019192606075495475,
+      "falloff_across": 0.052451848181408516,
+      "even_part_of_lead": -4.25796615024978e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.835398798003075,
+      "c_measured_turning_mean": 0.8369856723421106,
+      "c_from_shape": 1.0532555428673271,
+      "falloff_along": -0.0016483398187641795,
+      "falloff_across": 0.06355137300614933,
+      "even_part_of_lead": -5.886266486602402e-06
+     }
+    }
+   }
+  ]
+ },
+ "60000": {
+  "mark": 60000,
+  "pitch": 1.6707385625872744,
+  "turning_mean": -0.029412261511332943,
+  "lap_mean": 213.624692027119,
+  "moments": [
+   {
+    "t": 60080.0,
+    "rule_1_slope": 0.9862932450108498,
+    "rule_1_correlation": 0.9999710087268163,
+    "turning_here": -0.029363113256473363,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.6926619260778244,
+      "c_measured_turning_mean": 0.6915044793829729,
+      "c_from_shape": 1.0683949129944548,
+      "falloff_along": -0.0009849196505228286,
+      "falloff_across": 0.029785881809877623,
+      "even_part_of_lead": 1.13763431025685e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.69020476609258,
+      "c_measured_turning_mean": 0.6890514253426296,
+      "c_from_shape": 1.0412637473814923,
+      "falloff_along": -0.0007239154986265825,
+      "falloff_across": 0.035811155246089424,
+      "even_part_of_lead": 1.0540101663374622e-05
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.6814328819868798,
+      "c_measured_turning_mean": 0.680294199164388,
+      "c_from_shape": 0.9892505082183058,
+      "falloff_along": 0.0002608627394577251,
+      "falloff_across": 0.048274034492048916,
+      "even_part_of_lead": 2.5477318537541274e-06
+     }
+    }
+   },
+   {
+    "t": 60160.0,
+    "rule_1_slope": 0.9869707349424498,
+    "rule_1_correlation": 0.9999697537566916,
+    "turning_here": -0.029361508331236227,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.6920458909195515,
+      "c_measured_turning_mean": 0.6908517110798442,
+      "c_from_shape": 1.0716771285386282,
+      "falloff_along": -0.0010349262562859875,
+      "falloff_across": 0.02991237370392605,
+      "even_part_of_lead": -2.146070431415653e-06
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.6894544652809707,
+      "c_measured_turning_mean": 0.6882647571508628,
+      "c_from_shape": 1.0452739787708154,
+      "falloff_along": -0.0007924029366451208,
+      "falloff_across": 0.035797187502030925,
+      "even_part_of_lead": -1.7542493655564942e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.6807601325941219,
+      "c_measured_turning_mean": 0.6795854272217078,
+      "c_from_shape": 0.9930312749289074,
+      "falloff_along": 0.00016878349566515498,
+      "falloff_across": 0.04827149616619034,
+      "even_part_of_lead": 8.93354267476193e-06
+     }
+    }
+   },
+   {
+    "t": 60240.0,
+    "rule_1_slope": 0.986508616749898,
+    "rule_1_correlation": 0.9999752100443098,
+    "turning_here": -0.029420733580130774,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.6900860491169791,
+      "c_measured_turning_mean": 0.6902848252798489,
+      "c_from_shape": 1.0689798017244878,
+      "falloff_along": -0.0010014445403174021,
+      "falloff_across": 0.030037322153224178,
+      "even_part_of_lead": -4.370647643196085e-07
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.68705775711859,
+      "c_measured_turning_mean": 0.6872556609956567,
+      "c_from_shape": 1.0409250867148119,
+      "falloff_along": -0.0007137630154003922,
+      "falloff_across": 0.03559520482512863,
+      "even_part_of_lead": -4.65427687370689e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.679180008989411,
+      "c_measured_turning_mean": 0.6793756437167866,
+      "c_from_shape": 0.9896182775739163,
+      "falloff_along": 0.0002533246363319958,
+      "falloff_across": 0.048548719173955965,
+      "even_part_of_lead": -7.251244030545556e-06
+     }
+    }
+   }
+  ]
+ },
+ "80000": {
+  "mark": 80000,
+  "pitch": 1.6723535642537812,
+  "turning_mean": -0.029771701991036285,
+  "lap_mean": 211.0455528901686,
+  "moments": [
+   {
+    "t": 80080.0,
+    "rule_1_slope": 0.9872268398032037,
+    "rule_1_correlation": 0.9999730936345593,
+    "turning_here": -0.02975157700685006,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.6009280955758355,
+      "c_measured_turning_mean": 0.600521882037081,
+      "c_from_shape": 1.034472198284012,
+      "falloff_along": -0.00040015567540151035,
+      "falloff_across": 0.02361629478580467,
+      "even_part_of_lead": 9.495404321236203e-06
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.5982298749125423,
+      "c_measured_turning_mean": 0.5978254853087512,
+      "c_from_shape": 1.00047591096344,
+      "falloff_along": -6.764717155361582e-06,
+      "falloff_across": 0.02843526363831711,
+      "even_part_of_lead": 4.68284043112898e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.5909686381262155,
+      "c_measured_turning_mean": 0.5905691569510907,
+      "c_from_shape": 0.9364730584590611,
+      "falloff_along": 0.0013464343828792189,
+      "falloff_across": 0.04104296294113759,
+      "even_part_of_lead": 2.9312937626577162e-06
+     }
+    }
+   },
+   {
+    "t": 80160.0,
+    "rule_1_slope": 0.9883834666025657,
+    "rule_1_correlation": 0.9999721403580641,
+    "turning_here": -0.02980912286814279,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.599591917799969,
+      "c_measured_turning_mean": 0.6003455614941321,
+      "c_from_shape": 1.0336630302084302,
+      "falloff_along": -0.0003904167320529804,
+      "falloff_across": 0.023585995361525842,
+      "even_part_of_lead": -6.481480428573681e-06
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.5968965477159227,
+      "c_measured_turning_mean": 0.5976468035247475,
+      "c_from_shape": 0.9996931166161519,
+      "falloff_along": 4.358961762044319e-06,
+      "falloff_across": 0.028403577026075613,
+      "even_part_of_lead": -1.8310313772340256e-06
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.5896246954913629,
+      "c_measured_turning_mean": 0.5903658111076481,
+      "c_from_shape": 0.9358016359515408,
+      "falloff_along": 0.0013596664117616624,
+      "falloff_across": 0.04099862205600477,
+      "even_part_of_lead": -4.2482248966725644e-07
+     }
+    }
+   },
+   {
+    "t": 80240.0,
+    "rule_1_slope": 0.9874177379709477,
+    "rule_1_correlation": 0.9999758242203249,
+    "turning_here": -0.02981978699215614,
+    "by_radius": {
+     "1.5": {
+      "c_measured_turning_here": 0.5990271281175957,
+      "c_measured_turning_mean": 0.5999946314244282,
+      "c_from_shape": 1.040569681711918,
+      "falloff_along": -0.000466699919453184,
+      "falloff_across": 0.02347402458949532,
+      "even_part_of_lead": 1.2542176979266247e-05
+     },
+     "2.0": {
+      "c_measured_turning_here": 0.5967021213587068,
+      "c_measured_turning_mean": 0.5976658694904862,
+      "c_from_shape": 1.0068650119565439,
+      "falloff_along": -9.780829920486958e-05,
+      "falloff_across": 0.028592529014625216,
+      "even_part_of_lead": 1.1859229388828593e-05
+     },
+     "3.0": {
+      "c_measured_turning_here": 0.5888621593450669,
+      "c_measured_turning_mean": 0.5898132449632179,
+      "c_from_shape": 0.9400536134766867,
+      "falloff_along": 0.0012593694162606542,
+      "falloff_across": 0.04075715532525591,
+      "even_part_of_lead": 2.547395417228787e-06
+     }
+    }
+   }
+  ]
+ }
+}

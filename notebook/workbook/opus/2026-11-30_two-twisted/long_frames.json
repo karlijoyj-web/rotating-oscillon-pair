@@ -1,0 +1,22 @@
+{
+  "1000": {
+    "dip_share_of_weaker_core": 0.7780423785987086,
+    "peak_to_peak": 13.8
+  },
+  "20000": {
+    "dip_share_of_weaker_core": 0.9279856176791947,
+    "peak_to_peak": 10.0
+  },
+  "40000": {
+    "dip_share_of_weaker_core": 0.9776880327403539,
+    "peak_to_peak": 7.200000000000001
+  },
+  "60000": {
+    "dip_share_of_weaker_core": 0.9917432001293688,
+    "peak_to_peak": 5.4
+  },
+  "80000": {
+    "dip_share_of_weaker_core": 0.9959960333194025,
+    "peak_to_peak": 4.4
+  }
+}

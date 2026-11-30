@@ -1,0 +1,22 @@
+g123-b11.89-f-middle-t80000 mark 1000 kept  103s
+g123-b11.89-f-middle-t80000 t=5000 363s
+g123-b11.89-f-middle-t80000 t=10000 659s
+g123-b11.89-f-middle-t80000 t=15000 907s
+g123-b11.89-f-middle-t80000 t=20000 1173s
+g123-b11.89-f-middle-t80000 mark 20000 kept  1191s
+g123-b11.89-f-middle-t80000 t=25000 1422s
+g123-b11.89-f-middle-t80000 t=30000 1589s
+g123-b11.89-f-middle-t80000 t=35000 1755s
+g123-b11.89-f-middle-t80000 t=40000 1921s
+g123-b11.89-f-middle-t80000 mark 40000 kept  1933s
+g123-b11.89-f-middle-t80000 t=45000 2089s
+g123-b11.89-f-middle-t80000 t=50000 2252s
+g123-b11.89-f-middle-t80000 t=55000 2415s
+g123-b11.89-f-middle-t80000 t=60000 2578s
+g123-b11.89-f-middle-t80000 mark 60000 kept  2590s
+g123-b11.89-f-middle-t80000 t=65000 2742s
+g123-b11.89-f-middle-t80000 t=70000 2904s
+g123-b11.89-f-middle-t80000 t=75000 3067s
+g123-b11.89-f-middle-t80000 t=80000 3229s
+g123-b11.89-f-middle-t80000 mark 80000 kept  3241s
+g123-b11.89-f-middle-t80000 done 3241s  worst energy balance 0.0549%

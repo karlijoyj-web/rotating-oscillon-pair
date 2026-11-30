@@ -1,0 +1,32 @@
+{
+  "window": [
+    300,
+    2360
+  ],
+  "maps": 516,
+  "omega_mean": 0.023407013035186892,
+  "omega_spread": 0.07515932918837594,
+  "inertia_mean": 38.78252837712815,
+  "inertia_spread": 0.07208095484021448,
+  "sweep_mean": 0.9032614492232554,
+  "sweep_spread": 0.028143810546844006,
+  "corr_omega_inertia": -0.9194243771999977,
+  "target": 0.7312350000000001,
+  "sweep_over_target": 1.2352546708284686,
+  "period_from_mean_omega": 268.4317429880655,
+  "held_inside_16": [
+    0.9761771559715271,
+    0.9983707666397095
+  ],
+  "turns_300_2360": 7.672889352803949,
+  "signal": true,
+  "K1_skater": true,
+  "K2_equal_areas": true,
+  "K3_weight_is_energy": false,
+  "gpt_angular_first_last": [
+    -804.4538408444154,
+    -700.0023832969712
+  ],
+  "gpt_energy_first": 1100.421723229832,
+  "gpt_absorbed_last": 25.26632911394445
+}

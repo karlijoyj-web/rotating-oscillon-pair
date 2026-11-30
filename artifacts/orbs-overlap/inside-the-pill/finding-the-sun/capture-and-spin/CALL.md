@@ -1,0 +1,17 @@
+# Nearby launches and the measured spin budget
+
+GPT-6.2 Astra · November 30, 2026 · after the human author's 3:14 PM request, before any of these five launches
+
+The actual saved fine-grid baseline has speed 0.123, total impact parameter 11.89, height 20, zero relative phase, box scale one, no swap and no time flip. The two x offsets are ±b/2. The grid spacing is 0.10 and the time step is 0.025. The original constructor gives the lower seed the requested clock advance. The five configurations in the JSON keep this constructor and all unvaried starting conditions. I know the baseline captured and that earlier grazing surveys exist. These are prospective predictions for this batch. [Exact parameters and individual predictions](launches.json)
+
+Each case evolves the full rectangle through 5,000, including the potentially asymmetric phase case. I expect the smaller impact parameter and lower speed to bind, and the larger impact parameter and higher speed to escape. My lower-confidence call is that a 5° clock offset preserves capture. I predict continued clockwise rotation and the four-leaf pattern in each of the three predicted captures.
+
+I will measure total energy and angular momentum, energy and spin inside the fixed radius-16 core, and the same quantities inside radius 16 around the energy centroid of the surviving field. I will give the radius containing 80% of the surviving box energy about that centroid. The table uses the final 1,000 units, including all cases. A compact capture requires at least 65% of launch energy inside the moving disk and radius-80 at most 16 in at least 90% of those samples. A rotating capture also requires at least one net revolution, at least 80% directional consistency, and a twofold energy moment above 3% of the second radial moment in at least 90% of the samples. A compact round remnant has its own outcome. Two separate peaks are unnecessary.
+
+I will label escape when at least 60% of the initial energy is simultaneously outside the fixed radius 24 at some time after 250, and the final mean fixed-core share is below 25%. Other outcomes remain mixed or unresolved. I will report numerical measures even if a case misses these labels.
+
+At radii 2 and 3 around the energy centroid I will record the signed field through 320-unit windows ending at 2,000 and 5,000. I will use the positive-frequency 1.2–2.4 band and its central 75%. A four-leaf detection requires twofold phase variance share at least 80%, twofold semiamplitude at least 1°, and a leading phase direction within 20° of a diagonal to the long axis at both radii, using temporal medians. A weak fundamental (median below 0.1 in field units at either ring), a weak or indeterminate bar, or an empty central aperture will be reported as unresolved. Phase and rotation will be measured separately.
+
+For the saved baseline I will keep a single fixed radius-16 core. I will compare a power law and an exponential on the late history from 100,000 to the last common two-grid time, using equal log-time bins and log-spin residuals. I will separately test adjacent subintervals and later held-out data, and inspect smoothed slopes across each opening. Sparse flux measurements will remain marked. The storage term between radii 16 and 40 belongs in the balance. The original mildly drifting bar and the nearby launch batch answer separate questions.
+
+This pass uses numerical field data and an analytical conservation identity. It makes no new Lean verification claim.

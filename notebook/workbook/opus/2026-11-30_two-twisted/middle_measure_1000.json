@@ -1,0 +1,247 @@
+{
+ "mark": 1000,
+ "units_listened": 320.0,
+ "centre_cell": [
+  0.06666666666666667,
+  0.06666666666666667
+ ],
+ "swing_centre": 2.77169132232666,
+ "swing_largest": 3.0298423767089844,
+ "swing_largest_at_radius": 6.034714390737791,
+ "centre_over_largest": 0.9147971998917225,
+ "sharp_cut_largest_abs_q": 3.0271019524058453,
+ "pitch_centre": 1.6571579015183087,
+ "turning": -0.023578906129804778,
+ "lap": 266.4748429206121,
+ "long_over_short": 4.027878466954478,
+ "half_length_rms": 5.6279488696812265,
+ "half_width_rms": 1.4020710764763722,
+ "strongest_line": {
+  "centre": 1.6556994952886883,
+  "3 right": 1.655409965893191,
+  "3 up": 1.656220553684995,
+  "5 right": 1.6552616031795422
+ },
+ "moment": 1160.0,
+ "lead_peak_to_peak_inside_half": 1.5042968646159491,
+ "long_axis_degrees_at_moment": -31.71891948937796,
+ "round_the_centre": {
+  "1.0": {
+   "winding": -0.0,
+   "fold_sizes_0_to_6": [
+    0.0005104337800643544,
+    3.838873911183648e-05,
+    0.021796271098466376,
+    4.520258550888319e-05,
+    0.00011915403044779182,
+    5.382772357021336e-05,
+    1.4131903518315157e-05
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.04359254219693275,
+   "leaf_off_long_axis_degrees": 49.22653098240513,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.9082979691066944
+  },
+  "2.0": {
+   "winding": 0.0,
+   "fold_sizes_0_to_6": [
+    0.0017927285485593058,
+    1.4459917405636387e-05,
+    0.08725832946191597,
+    1.3253292801190423e-05,
+    0.0017793994113572712,
+    1.2359425238438278e-05,
+    5.427660142379495e-05
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.17451665892383195,
+   "leaf_off_long_axis_degrees": 48.93289470297313,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.6519962529404157
+  },
+  "3.0": {
+   "winding": -0.0,
+   "fold_sizes_0_to_6": [
+    0.0041447714909879285,
+    4.21526292194058e-05,
+    0.19582090888566994,
+    4.0845217446931025e-05,
+    0.008213428760296014,
+    4.891865859267265e-05,
+    0.0005432298910647221
+   ],
+   "largest_fold": 2,
+   "twofold_peak_to_peak": 0.3916418177713399,
+   "leaf_off_long_axis_degrees": 48.51008168076106,
+   "leaf_ahead_is_clockwise_of_axis": false,
+   "strength_low_over_high": 0.36733872933296435
+  }
+ },
+ "rings": {
+  "2": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.803769030385532,
+    "power": 0.23990956854015477,
+    "can_leave": true,
+    "spin_flux_estimate": 1.3420914227246374
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8038999240381923,
+    "power": 0.1582547124226528,
+    "can_leave": true,
+    "spin_flux_estimate": 1.2007457561898895
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8039823930353789,
+    "power": 0.11340911967649905,
+    "can_leave": true,
+    "spin_flux_estimate": 1.0869294512159606
+   }
+  },
+  "4": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.845276186650606,
+    "power": 0.35382973897616393,
+    "can_leave": true,
+    "spin_flux_estimate": 13.799574808350345
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8466068192578744,
+    "power": 0.16036609044092515,
+    "can_leave": true,
+    "spin_flux_estimate": 8.462364225392681
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.847641073271055,
+    "power": 0.13103417204066717,
+    "can_leave": true,
+    "spin_flux_estimate": 8.73979746806037
+   }
+  },
+  "6": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.846128714081707,
+    "power": 7.562695948642316,
+    "can_leave": true,
+    "spin_flux_estimate": 446.6227120180629
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.847977977769297,
+    "power": 4.816577221984781,
+    "can_leave": true,
+    "spin_flux_estimate": 386.88939869636823
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.8495764455280377,
+    "power": 3.5745398058382216,
+    "can_leave": true,
+    "spin_flux_estimate": 364.9138146795988
+   }
+  },
+  "8": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.8910773396252916,
+    "power": 6.501141082373423,
+    "can_leave": true,
+    "spin_flux_estimate": 723.7233091403119
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.8903224171730701,
+    "power": 4.482677545023505,
+    "can_leave": true,
+    "spin_flux_estimate": 662.5328192797738
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.847727275429694,
+    "power": 3.2958318106342395,
+    "can_leave": true,
+    "spin_flux_estimate": 440.0575952428085
+   }
+  },
+  "10": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.940329011454478,
+    "power": 2.590343118599598,
+    "can_leave": true,
+    "spin_flux_estimate": 450.3987456851049
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.9368507417153908,
+    "power": 1.5678364582394029,
+    "can_leave": true,
+    "spin_flux_estimate": 358.7791454371077
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.937294466886799,
+    "power": 1.2515158664955814,
+    "can_leave": true,
+    "spin_flux_estimate": 358.59276891552446
+   }
+  },
+  "12": {
+   "24.0": {
+    "side": "clockwise",
+    "pitch": 1.9859597461378267,
+    "power": 0.44744771031638453,
+    "can_leave": true,
+    "spin_flux_estimate": 108.1265251031455
+   },
+   "32.0": {
+    "side": "clockwise",
+    "pitch": 1.9855730173906931,
+    "power": 0.2752747779760475,
+    "can_leave": true,
+    "spin_flux_estimate": 88.59737891072416
+   },
+   "40.0": {
+    "side": "clockwise",
+    "pitch": 1.9844590334680177,
+    "power": 0.2070185683966033,
+    "can_leave": true,
+    "spin_flux_estimate": 83.02376171232608
+   }
+  }
+ },
+ "spin_share_by_fold": {
+  "24.0": {
+   "2": 0.0007695421163194646,
+   "4": 0.00791254144279373,
+   "6": 0.2560891018176459,
+   "8": 0.4149758783309284,
+   "10": 0.2582542426495051,
+   "12": 0.06199869364280739
+  },
+  "32.0": {
+   "2": 0.0007970634997177091,
+   "4": 0.005617377043063853,
+   "6": 0.25681991090863365,
+   "8": 0.43979395712264735,
+   "10": 0.23816012658270508,
+   "12": 0.058811564843232356
+  },
+  "40.0": {
+   "2": 0.0008651040769884332,
+   "4": 0.006956140909802213,
+   "6": 0.290440587910796,
+   "8": 0.35024869307606926,
+   "10": 0.2854095691494462,
+   "12": 0.06607990487689787
+  }
+ }
+}

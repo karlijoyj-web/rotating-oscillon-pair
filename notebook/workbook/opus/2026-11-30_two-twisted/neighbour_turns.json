@@ -1,0 +1,32 @@
+{
+ "impact-plus": {
+  "from_t": 100.0,
+  "half_energy_gone_by_t": 340.0,
+  "turns": -0.447,
+  "sample_step": 10.0
+ },
+ "speed-plus": {
+  "from_t": 100.0,
+  "half_energy_gone_by_t": 400.0,
+  "turns": -0.608,
+  "sample_step": 10.0
+ },
+ "impact-minus": {
+  "from_t": 100.0,
+  "half_energy_gone_by_t": 480.0,
+  "turns": -0.948,
+  "sample_step": 10.0
+ },
+ "speed-minus": {
+  "from_t": 100.0,
+  "half_energy_gone_by_t": 520.0,
+  "turns": -1.047,
+  "sample_step": 10.0
+ },
+ "phase-five": {
+  "from_t": 100.0,
+  "half_energy_gone_by_t": 680.0,
+  "turns": -1.62,
+  "sample_step": 10.0
+ }
+}

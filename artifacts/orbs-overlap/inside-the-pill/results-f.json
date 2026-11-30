@@ -1,0 +1,459 @@
+{
+  "grid": "f",
+  "age": 80000,
+  "clock": {
+    "start": 79760.0,
+    "stop": 80000.0,
+    "samples": 1201,
+    "complete_cycles_between_upcrossings": 63,
+    "period": 3.757135025159288,
+    "omega": 1.6723341762020394,
+    "period_min_max": [
+      3.7564517136197537,
+      3.757611741995788
+    ],
+    "center_q_min_max": [
+      -3.0689210891723633,
+      3.068913221359253
+    ],
+    "rings": {
+      "0": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 3.008754978554739,
+        "maximum_neighbor_phase_step_degrees": 2.7685373223725795e-15,
+        "largest_phase_offset_from_center_degrees": 2.7685373223725795e-15
+      },
+      "0.5": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 3.001278171848722,
+        "maximum_neighbor_phase_step_degrees": 0.023947962736308066,
+        "largest_phase_offset_from_center_degrees": 0.24828436613795046
+      },
+      "1": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 2.9779559590129563,
+        "maximum_neighbor_phase_step_degrees": 0.09440980299303024,
+        "largest_phase_offset_from_center_degrees": 0.9718105088256717
+      },
+      "2": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 2.818220147999569,
+        "maximum_neighbor_phase_step_degrees": 0.36563150133386557,
+        "largest_phase_offset_from_center_degrees": 3.9402030704000173
+      },
+      "3": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 2.295108641295685,
+        "maximum_neighbor_phase_step_degrees": 0.8132934663661937,
+        "largest_phase_offset_from_center_degrees": 8.969221180805782
+      },
+      "4": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 1.4456840687836747,
+        "maximum_neighbor_phase_step_degrees": 1.4624114161444963,
+        "largest_phase_offset_from_center_degrees": 15.543766997957821
+      },
+      "6": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 0.34205828406724287,
+        "maximum_neighbor_phase_step_degrees": 3.2255457205198703,
+        "largest_phase_offset_from_center_degrees": 29.641117291196252
+      },
+      "8": {
+        "winding_min_max": [
+          0,
+          0
+        ],
+        "minimum_phase_space_radius": 0.06320522506948682,
+        "maximum_neighbor_phase_step_degrees": 6.018195081083149,
+        "largest_phase_offset_from_center_degrees": 46.31749072587202
+      },
+      "12": {
+        "winding_min_max": [
+          0,
+          2
+        ],
+        "minimum_phase_space_radius": 1.4518551056939848e-05,
+        "maximum_neighbor_phase_step_degrees": 179.86019505439685,
+        "largest_phase_offset_from_center_degrees": 179.45152289086678
+      },
+      "16": {
+        "winding_min_max": [
+          4,
+          4
+        ],
+        "minimum_phase_space_radius": 0.00039717919495118475,
+        "maximum_neighbor_phase_step_degrees": 27.44184689461174,
+        "largest_phase_offset_from_center_degrees": 179.99956919908925
+      },
+      "24": {
+        "winding_min_max": [
+          6,
+          6
+        ],
+        "minimum_phase_space_radius": 0.0015590036265944864,
+        "maximum_neighbor_phase_step_degrees": 26.41745897359441,
+        "largest_phase_offset_from_center_degrees": 179.99345209139543
+      }
+    }
+  },
+  "shape": {
+    "age": 80000,
+    "window_length": 220.0,
+    "measured_laps": 1.042445688016847,
+    "signed_bar_rate": -0.02977208292317293,
+    "lap": 211.04285257411752,
+    "cycles_in_shape_average": 57,
+    "native_radii": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0
+    ],
+    "mean_inner_degrees_from_r4": [
+      -0.006621965339395671,
+      -0.004773126074253139,
+      -0.003270338437979953,
+      -0.002368017991502758,
+      -0.0019952107341564196,
+      -0.0019418852900459408,
+      -0.001987644420228522,
+      -0.0019848434816519154,
+      -0.0018749078178924717,
+      -0.0016512584015144947,
+      -0.0013626480874178361,
+      -0.0010887905791205498,
+      -0.0008267962667766237,
+      -0.0004770301586531275,
+      1.5813845366001294e-19
+    ],
+    "mean_inner_m2_fractional_contrast": [
+      0.002614692563328442,
+      0.006150875089058123,
+      0.011634492932229476,
+      0.01966472331774305,
+      0.031089225365040857,
+      0.04703356329511148,
+      0.06890297984254806,
+      0.09833106978322154,
+      0.1370505759208278,
+      0.18667515079606978,
+      0.24840336369848698,
+      0.3226827439859675,
+      0.4089002111516538,
+      0.5052003596699202,
+      0.608553790416132
+    ],
+    "least_inner_m2_contrast_across_cycles": 0.0026094503620180502,
+    "largest_inner_angle_range_across_a_cycle_deg": 0.02879167019113431,
+    "min_median_max_30_degree_injection_recovered": [
+      29.999730704225925,
+      30.000573525513254,
+      30.00138558337426
+    ],
+    "largest_linear_cubic_difference_inner_deg": 0.04735279934081999,
+    "disks": {
+      "0.5": {
+        "fraction_of_energy_inside_16": 0.01082937533352818,
+        "fraction_of_net_spin_inside_16": 1.7969590544090926e-07,
+        "mean_energy_density": 12.80781559108782
+      },
+      "1": {
+        "fraction_of_energy_inside_16": 0.042185983026310124,
+        "fraction_of_net_spin_inside_16": 1.1382712630562354e-05,
+        "mean_energy_density": 12.763331903034246
+      },
+      "2": {
+        "fraction_of_energy_inside_16": 0.17207981872128705,
+        "fraction_of_net_spin_inside_16": 0.0010961373713918323,
+        "mean_energy_density": 12.506657418645021
+      },
+      "3": {
+        "fraction_of_energy_inside_16": 0.359598632995663,
+        "fraction_of_net_spin_inside_16": 0.016130238322620075,
+        "mean_energy_density": 11.873702279163147
+      },
+      "4": {
+        "fraction_of_energy_inside_16": 0.5783238251422745,
+        "fraction_of_net_spin_inside_16": 0.10610871879182925,
+        "mean_energy_density": 10.641822612012094
+      },
+      "6": {
+        "fraction_of_energy_inside_16": 0.8973956776728563,
+        "fraction_of_net_spin_inside_16": 0.6256791184302598,
+        "mean_energy_density": 7.324196734275776
+      },
+      "8": {
+        "fraction_of_energy_inside_16": 0.9878706579468718,
+        "fraction_of_net_spin_inside_16": 0.9335650918891092,
+        "mean_energy_density": 4.547704878013423
+      },
+      "12": {
+        "fraction_of_energy_inside_16": 0.999817889955842,
+        "fraction_of_net_spin_inside_16": 0.9978062050081896,
+        "mean_energy_density": 2.0445210371594986
+      },
+      "16": {
+        "fraction_of_energy_inside_16": 1.0,
+        "fraction_of_net_spin_inside_16": 1.0,
+        "mean_energy_density": 1.1501734611818641
+      },
+      "20": {
+        "fraction_of_energy_inside_16": 1.0000181393122285,
+        "fraction_of_net_spin_inside_16": 1.0004195524759236,
+        "mean_energy_density": 0.7361842465392971
+      }
+    }
+  },
+  "central_beats_per_lap": 56.17121853776605,
+  "radiation": {
+    "age": 80000,
+    "duration": 840.0,
+    "core_pitch": 1.6723684156979644,
+    "expected_free_threshold_continuum": 1.8,
+    "radius": [
+      24.0,
+      28.0,
+      32.0,
+      36.0,
+      40.0,
+      44.0,
+      48.0
+    ],
+    "gross_angular_flux": [
+      -0.0013799779249624982,
+      -0.0013808876893374275,
+      -0.001381756841241592,
+      -0.0013826205157212472,
+      -0.0013834183952670612,
+      -0.0013842471860147513,
+      -0.0013842495700805502
+    ],
+    "gross_energy_flux": [
+      0.0004283635585396339,
+      0.00042864193935685993,
+      0.000428907925387073,
+      0.00042916608855380874,
+      0.0004294181315143682,
+      0.00042966774653963133,
+      0.0004299314246055807
+    ],
+    "max_relative_flux_closure": 1.3942853719806081e-05,
+    "modes": {
+      "2": {
+        "strongest_positive_pitch": 1.8509426605115464,
+        "largest_field_line_signed": 1.8509426605115464,
+        "predicted_pitch": 1.7319125815443102,
+        "fit_near_prediction": 1.7335844298406562,
+        "j_percent_at_40": -0.00508605989407664,
+        "energy_percent_at_40": 0.13515333641658644,
+        "all_power_32_over_24": 0.8011296758010583,
+        "line_power_32_over_24": 0.000268366350505031,
+        "local_outward_k_at_40": 0.12801011548319804
+      },
+      "4": {
+        "strongest_positive_pitch": 1.8509830397130251,
+        "largest_field_line_signed": 1.8509830397130251,
+        "predicted_pitch": 1.791456747390656,
+        "fit_near_prediction": 1.7914721670591625,
+        "j_percent_at_40": -0.0013448958528767946,
+        "energy_percent_at_40": 0.08912795732917754,
+        "all_power_32_over_24": 0.031427251075295586,
+        "line_power_32_over_24": 0.021492405528993272,
+        "local_outward_k_at_40": -0.0011742502711527196
+      },
+      "6": {
+        "strongest_positive_pitch": 1.8510023797447128,
+        "largest_field_line_signed": 1.8510023797447128,
+        "predicted_pitch": 1.851000913237002,
+        "fit_near_prediction": 1.8510033124404766,
+        "j_percent_at_40": 91.11108447125912,
+        "energy_percent_at_40": 90.66691131030876,
+        "all_power_32_over_24": 0.6883630061853844,
+        "line_power_32_over_24": 0.6884640967094177,
+        "local_outward_k_at_40": 0.4056279070029764
+      },
+      "8": {
+        "strongest_positive_pitch": 1.9105586278879967,
+        "largest_field_line_signed": 1.9105586278879967,
+        "predicted_pitch": 1.9105450790833478,
+        "fit_near_prediction": 1.9105599513353662,
+        "j_percent_at_40": 9.026498753821443,
+        "energy_percent_at_40": 7.117353317932245,
+        "all_power_32_over_24": 0.6912948126389203,
+        "line_power_32_over_24": 0.6965628045282312,
+        "local_outward_k_at_40": 0.607352893392397
+      },
+      "10": {
+        "strongest_positive_pitch": 1.8509378432721502,
+        "largest_field_line_signed": 1.8509378432721502,
+        "predicted_pitch": 1.9700892449296936,
+        "fit_near_prediction": 1.9701113865320818,
+        "j_percent_at_40": -0.1939270509426571,
+        "energy_percent_at_40": 1.0648566697307331,
+        "all_power_32_over_24": 0.4507957419581576,
+        "line_power_32_over_24": 0.6967599900328961,
+        "local_outward_k_at_40": 0.7605305326913838
+      },
+      "12": {
+        "strongest_positive_pitch": 1.8509444006310412,
+        "largest_field_line_signed": 1.8509444006310412,
+        "predicted_pitch": 2.0296334107760394,
+        "fit_near_prediction": 2.0296614614593107,
+        "j_percent_at_40": -0.11222710641758388,
+        "energy_percent_at_40": 0.426930963083322,
+        "all_power_32_over_24": 7.134109586149071,
+        "line_power_32_over_24": 0.6942255392311787,
+        "local_outward_k_at_40": 0.8878865229915728
+      },
+      "14": {
+        "strongest_positive_pitch": 1.8509774846537026,
+        "largest_field_line_signed": -1.8509455992707446,
+        "predicted_pitch": 2.0891775766223852,
+        "fit_near_prediction": 2.0892224170621088,
+        "j_percent_at_40": 0.03738523865912809,
+        "energy_percent_at_40": 0.25595289371120283,
+        "all_power_32_over_24": 13.92431461396628,
+        "line_power_32_over_24": 0.68766885425276,
+        "local_outward_k_at_40": 1.0001778689774254
+      }
+    }
+  },
+  "archive": {
+    "source": "g123-b11.89-f-t80000-s1.npz",
+    "rows": [
+      {
+        "age": 1000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 1.3642420526593924e-12,
+        "absolute_spin_difference": 2.0463630789890885e-12
+      },
+      {
+        "age": 2400,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 5.4569682106375694e-12,
+        "absolute_spin_difference": 1.8530954548623413e-11
+      },
+      {
+        "age": 10000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 1.0913936421275139e-11,
+        "absolute_spin_difference": 2.944489096989855e-11
+      },
+      {
+        "age": 20000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 2.7966962079517543e-11,
+        "absolute_spin_difference": 4.871480996371247e-11
+      },
+      {
+        "age": 40000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 7.16227077646181e-12,
+        "absolute_spin_difference": 2.751221472863108e-11
+      },
+      {
+        "age": 60000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 1.2050804798491299e-11,
+        "absolute_spin_difference": 2.6147972675971687e-12
+      },
+      {
+        "age": 80000,
+        "differing_pixels": 0,
+        "max_count_difference": 0,
+        "absolute_energy_difference": 4.5361048250924796e-11,
+        "absolute_spin_difference": 1.7905676941154525e-12
+      }
+    ],
+    "pixels_per_map": 38400
+  },
+  "pulse": {
+    "grid": "f",
+    "age": 80000,
+    "unit_nudge": 0.002,
+    "support": 1.2,
+    "time_spacing": 0.2,
+    "duration": 60.0,
+    "rings": {
+      "4": {
+        "arrival": 2.81320121034922,
+        "empty_arrival": 2.8234254015931355,
+        "peak": 0.042041549412026764,
+        "empty_peak": 0.05213567978059236,
+        "arrival_at_half_percent": 2.7230368176645063,
+        "arrival_at_five_percent": 3.012458232546164,
+        "halved_relative_l2": 2.6727587823780672e-08,
+        "all_angles_halved_relative_l2": 2.373311224862598e-08
+      },
+      "8": {
+        "arrival": 6.81734803349732,
+        "empty_arrival": 6.83532016885377,
+        "peak": 0.024408415719769518,
+        "empty_peak": 0.027316874543907146,
+        "arrival_at_half_percent": 6.68741091032503,
+        "arrival_at_five_percent": 7.476122133785239,
+        "halved_relative_l2": 2.8881303252911382e-08,
+        "all_angles_halved_relative_l2": 2.694933106315003e-08
+      },
+      "16": {
+        "arrival": 15.340582035233604,
+        "empty_arrival": 15.383528393903005,
+        "peak": 0.0123549005445047,
+        "empty_peak": 0.013665615741048714,
+        "arrival_at_half_percent": 15.180752923454312,
+        "arrival_at_five_percent": 15.903197462241556,
+        "halved_relative_l2": 3.051622631855899e-08,
+        "all_angles_halved_relative_l2": 3.04860828123145e-08
+      },
+      "24": {
+        "arrival": 24.062357620987378,
+        "empty_arrival": 24.070380994128158,
+        "peak": 0.008693218824328778,
+        "empty_peak": 0.009282382201409606,
+        "arrival_at_half_percent": 23.997027247247615,
+        "arrival_at_five_percent": 24.70186218078653,
+        "halved_relative_l2": 3.242666293933492e-08,
+        "all_angles_halved_relative_l2": 3.268142049804453e-08
+      }
+    }
+  }
+}

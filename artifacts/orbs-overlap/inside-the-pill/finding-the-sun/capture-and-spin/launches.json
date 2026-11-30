@@ -1,0 +1,14 @@
+{
+  "baseline_source": "notebook/workbook/opus/2026-11-30_two-twisted/long/g123-b11.89-h-t80000-s1.npz",
+  "baseline": {"speed": 0.123, "height": 20, "offset": 11.89, "phase": 0, "grid": "h", "scale": 1, "swap": false, "time_flip": false, "cadence": 4},
+  "baseline_dx": 0.1, "baseline_dt": 0.025,
+  "stop": 5000, "diagnostic_cadence": 10,
+  "phase_windows": [[1680,2000],[4680,5000]], "phase_cadence": 0.5,
+  "cases": [
+    {"id":"impact-minus","speed":0.123,"offset":11.7711,"phase":0,"prediction":"rotating capture, late leaves"},
+    {"id":"impact-plus","speed":0.123,"offset":12.0089,"phase":0,"prediction":"escape, no resolved late leaves"},
+    {"id":"speed-minus","speed":0.12177,"offset":11.89,"phase":0,"prediction":"rotating capture, late leaves"},
+    {"id":"speed-plus","speed":0.12423,"offset":11.89,"phase":0,"prediction":"escape, no resolved late leaves"},
+    {"id":"phase-five","speed":0.123,"offset":11.89,"phase":5,"prediction":"rotating capture, late leaves"}
+  ]
+}

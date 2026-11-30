@@ -1,0 +1,204 @@
+{
+  "time_interval": [
+    20.0,
+    39.0
+  ],
+  "radius": 4.0,
+  "angle_zero": "right, counterclockwise positive",
+  "tap": "Signed response to opposite compact center impulses divided by twice their amplitude.",
+  "crest_selection": "Ring mean removed. Fixed receiver chosen by greatest mean-square contrast in the first center beat. All its positive local maxima in the interval are used.",
+  "direction": "Independently find the greatest signed response on each half-ring at each crest.",
+  "bar": "Half the unwrapped argument of the untouched energy quadrupole integrated to radius 16.",
+  "controls": "The half tap and empty room use the same receivers, interval and normalization.",
+  "grid_comparison": "The bar angle and fast core phase at the tap differ between the two checkpoints.",
+  "grid_0.1333": {
+    "receiver_count": 128,
+    "time_samples": 96,
+    "angle_spacing_degrees": 2.8125,
+    "reference_pair_degrees": [
+      36.5625,
+      216.5625
+    ],
+    "center_period": 3.757135025159288,
+    "crests": [
+      {
+        "time": 20.400000000000002,
+        "receiver_indices": [
+          15,
+          79
+        ],
+        "lobe_degrees": 42.1875,
+        "bar_degrees": 35.370487331196834,
+        "values": [
+          0.008348687726034143,
+          0.008348687724368808
+        ],
+        "center_value": 0.008605836516961674
+      },
+      {
+        "time": 23.8,
+        "receiver_indices": [
+          13,
+          77
+        ],
+        "lobe_degrees": 36.5625,
+        "bar_degrees": 29.568151283646387,
+        "values": [
+          0.013236368863689396,
+          0.013236368864383286
+        ],
+        "center_value": 0.013408596096636805
+      },
+      {
+        "time": 27.400000000000002,
+        "receiver_indices": [
+          12,
+          76
+        ],
+        "lobe_degrees": 33.75,
+        "bar_degrees": 23.42072595798011,
+        "values": [
+          0.01366199068641126,
+          0.013661990686175338
+        ],
+        "center_value": 0.01105840935446134
+      },
+      {
+        "time": 31.200000000000003,
+        "receiver_indices": [
+          13,
+          77
+        ],
+        "lobe_degrees": 36.5625,
+        "bar_degrees": 16.940539398481317,
+        "values": [
+          0.011654951713804818,
+          0.011654951713860329
+        ],
+        "center_value": 0.003997639932810243
+      },
+      {
+        "time": 34.800000000000004,
+        "receiver_indices": [
+          14,
+          78
+        ],
+        "lobe_degrees": 39.375,
+        "bar_degrees": 10.792156850529125,
+        "values": [
+          0.010986768727558327,
+          0.010986768727516694
+        ],
+        "center_value": -0.002280589469577654
+      },
+      {
+        "time": 38.400000000000006,
+        "receiver_indices": [
+          15,
+          79
+        ],
+        "lobe_degrees": 42.1875,
+        "bar_degrees": 4.647292734671827,
+        "values": [
+          0.011980366345087923,
+          0.011980366346558968
+        ],
+        "center_value": -0.005295451378672933
+      }
+    ],
+    "bar_change_between_first_last_crest_degrees": -30.72319459652501,
+    "twofold_fraction_of_nonuniform_power": 0.9680301209205646,
+    "nonuniform_fraction_of_all_power": 0.6611665490915846,
+    "empty_to_occupied_twofold_rms": 1.5581511115592748e-15,
+    "relative_rms_difference_at_opposite_points": 2.2078509534545757e-10,
+    "relative_rms_change_at_half_tap": 1.7649572568644255e-08
+  },
+  "grid_0.10": {
+    "receiver_count": 128,
+    "time_samples": 96,
+    "angle_spacing_degrees": 2.8125,
+    "reference_pair_degrees": [
+      149.0625,
+      329.0625
+    ],
+    "center_period": 3.757259427700543,
+    "crests": [
+      {
+        "time": 21.200000000000003,
+        "receiver_indices": [
+          53,
+          117
+        ],
+        "lobe_degrees": 149.0625,
+        "bar_degrees": -37.72674887110519,
+        "values": [
+          0.02166403914224957,
+          0.021664039146662706
+        ],
+        "center_value": 0.024375356778932877
+      },
+      {
+        "time": 24.8,
+        "receiver_indices": [
+          53,
+          117
+        ],
+        "lobe_degrees": 149.0625,
+        "bar_degrees": -43.87528310538373,
+        "values": [
+          0.022231790843117716,
+          0.022231790846507365
+        ],
+        "center_value": 0.019027685440396735
+      },
+      {
+        "time": 28.400000000000002,
+        "receiver_indices": [
+          54,
+          118
+        ],
+        "lobe_degrees": 151.875,
+        "bar_degrees": -50.022391357321595,
+        "values": [
+          0.021392564781633205,
+          0.021392564788697
+        ],
+        "center_value": 0.007551058321231263
+      },
+      {
+        "time": 32.0,
+        "receiver_indices": [
+          56,
+          120
+        ],
+        "lobe_degrees": 157.5,
+        "bar_degrees": -56.16625490460891,
+        "values": [
+          0.022919333236975925,
+          0.022919333245829954
+        ],
+        "center_value": -0.0021298196251073875
+      },
+      {
+        "time": 35.6,
+        "receiver_indices": [
+          56,
+          120
+        ],
+        "lobe_degrees": 157.5,
+        "bar_degrees": -62.3080492689924,
+        "values": [
+          0.028603250004921588,
+          0.028603250012859682
+        ],
+        "center_value": -0.0060092734330829956
+      }
+    ],
+    "bar_change_between_first_last_crest_degrees": -24.58130039788721,
+    "twofold_fraction_of_nonuniform_power": 0.9474180400147042,
+    "nonuniform_fraction_of_all_power": 0.6840045487617725,
+    "empty_to_occupied_twofold_rms": 6.280161639061576e-16,
+    "relative_rms_difference_at_opposite_points": 4.247142106109469e-10,
+    "relative_rms_change_at_half_tap": 1.8115445810470783e-08
+  }
+}

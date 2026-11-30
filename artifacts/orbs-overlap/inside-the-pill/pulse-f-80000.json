@@ -1,0 +1,50 @@
+{
+  "grid": "f",
+  "age": 80000,
+  "unit_nudge": 0.002,
+  "support": 1.2,
+  "time_spacing": 0.2,
+  "duration": 60.0,
+  "rings": {
+    "4": {
+      "arrival": 2.81320121034922,
+      "empty_arrival": 2.8234254015931355,
+      "peak": 0.042041549412026764,
+      "empty_peak": 0.05213567978059236,
+      "arrival_at_half_percent": 2.7230368176645063,
+      "arrival_at_five_percent": 3.012458232546164,
+      "halved_relative_l2": 2.6727587823780672e-08,
+      "all_angles_halved_relative_l2": 2.373311224862598e-08
+    },
+    "8": {
+      "arrival": 6.81734803349732,
+      "empty_arrival": 6.83532016885377,
+      "peak": 0.024408415719769518,
+      "empty_peak": 0.027316874543907146,
+      "arrival_at_half_percent": 6.68741091032503,
+      "arrival_at_five_percent": 7.476122133785239,
+      "halved_relative_l2": 2.8881303252911382e-08,
+      "all_angles_halved_relative_l2": 2.694933106315003e-08
+    },
+    "16": {
+      "arrival": 15.340582035233604,
+      "empty_arrival": 15.383528393903005,
+      "peak": 0.0123549005445047,
+      "empty_peak": 0.013665615741048714,
+      "arrival_at_half_percent": 15.180752923454312,
+      "arrival_at_five_percent": 15.903197462241556,
+      "halved_relative_l2": 3.051622631855899e-08,
+      "all_angles_halved_relative_l2": 3.04860828123145e-08
+    },
+    "24": {
+      "arrival": 24.062357620987378,
+      "empty_arrival": 24.070380994128158,
+      "peak": 0.008693218824328778,
+      "empty_peak": 0.009282382201409606,
+      "arrival_at_half_percent": 23.997027247247615,
+      "arrival_at_five_percent": 24.70186218078653,
+      "halved_relative_l2": 3.242666293933492e-08,
+      "all_angles_halved_relative_l2": 3.268142049804453e-08
+    }
+  }
+}
