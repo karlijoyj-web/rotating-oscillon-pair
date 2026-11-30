@@ -1,12 +1,16 @@
 # Two oscillons that capture, merge and spin down
 
-Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
+In this simulation, two round pulses of energy skim past each other, get caught in orbit, and merge into a spinning oval.
 
-Two round oscillons launched past each other on a glancing path capture each other, rotate as a bound pair, merge into a single elliptical oscillon without a hard collision, and keep rotating past four million time units. A second nearby launch stayed bound through 5,000. At the longest run’s endpoint, outgoing waves and a measured numerical torque both contribute to the loss of angular momentum. This folder holds the code, recordings, predictions and scores.
+![Hubble’s NGC 1300 on the left and the simulated oscillon energy density on the right. In both, two arms curl away from the ends of a bright central bar.](figures/galaxy-and-oscillon.png)
 
-Please read the next section before anything else.
+*The resemblance is in the shape of the bar and its two curved arms. The panels have independent scales.* [Image notes and Hubble credit](figures/galaxy.md)
+
+[**Watch the pair rotate**](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif) (one recorded lap from earlier in the run) · [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
 
 ## What failed and what is weak
+
+Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
 1. **Two sampled speeds capture for at least 5,000. Only the baseline has the four-million-unit history.** In the original five-neighbour test, changing the impact parameter or speed by ±1%, or the relative phase by 5°, led to escape in all five cases. Three had been predicted to capture. A second speed scan found a capture at 0.1% below baseline. It retained 97.55% of the launch energy inside radius 16 at 2,400 and 96.82% at 5,000. At 0.1% above baseline the pair left after 2.52 turns. Both signs at 0.25% and 0.5% also escaped. The number of turns increased toward the baseline from both sides at the sampled speeds. The edges and connectedness of a capture band remain unknown. The baseline escaped on spacing 0.20 and captured on 2/15 and 0.10. The new speed scan used 0.10 only. [Measured follow-up](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/RESULT.md)
 
@@ -37,6 +41,8 @@ The round oscillon in this model has centre amplitude about 3.1 and frequency ab
 **The launch.** Two identical round oscillons, oscillating in phase, at speed 0.123 with impact parameter 11.89. Launch energy 1100.4, launch angular momentum about 804 in magnitude.
 
 ## What was observed
+
+Two round oscillons launched past each other on a glancing path capture each other, rotate as a bound pair, merge into a single elliptical oscillon without a hard collision, and keep rotating past four million time units. A second nearby launch stayed bound through 5,000. At the longest run’s endpoint, outgoing waves and a measured numerical torque both contribute to the loss of angular momentum. This folder holds the code, recordings, predictions and scores.
 
 Unless marked, both grids agree to the digits shown, with the 2/15 grid first.
 
@@ -83,8 +89,6 @@ The bump just above the mass gap follows the Hann-window sidelobe of the strong 
 ![Figure 6. Free releases of a full oval, a half oval and the angularly averaged core.](figures/06-standing-oscillation.png)
 
 </details>
-
-The barred spiral galaxy NGC 1300 appears beside the simulated energy pattern on a separate page. [Visual comparison and image credit](figures/galaxy.md)
 
 ## Scoreboard
 
