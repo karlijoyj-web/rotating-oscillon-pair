@@ -1,0 +1,157 @@
+{
+  "grid": "h",
+  "age": 80000,
+  "matched": {
+    "phase_method": "1.2 to 2.4 positive-frequency band, 320 units at cadence 0.5",
+    "spin_aperture": 11.9,
+    "radii": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "pitch": 1.6722906297518045,
+    "signed_turning": -0.029788541849517645,
+    "timestamp": 80160.0,
+    "snapshot_semiamplitude_degrees": [
+      0.8555987959912001,
+      3.3906927012398844,
+      7.485931651261803
+    ],
+    "median_semiamplitude_degrees": [
+      0.8553558399278067,
+      3.3895258176274883,
+      7.483573308348818
+    ],
+    "semiamplitude_degrees_ranges": [
+      [
+        0.8541298526493075,
+        3.384513837769116,
+        7.472832597881722
+      ],
+      [
+        0.8553558399278067,
+        3.3895258176274883,
+        7.483573308348818
+      ],
+      [
+        0.8565118191719514,
+        3.394051023622396,
+        7.493296923954324
+      ]
+    ],
+    "median_peak_to_peak_radians": [
+      0.02985755136580361,
+      0.11831677119790504,
+      0.26122598809010344
+    ],
+    "predicted_semiamplitude_degrees": [
+      1.4270974760778172,
+      5.708389904311269,
+      12.843877284700355
+    ],
+    "median_measured_over_rule": [
+      0.5993674953995685,
+      0.5937796601923678,
+      0.5826568677406521
+    ],
+    "snapshot_measured_over_rule": [
+      0.5995377402969675,
+      0.5939840757336949,
+      0.5828404838606684
+    ],
+    "exponent_log_fit": 1.9755780762437294,
+    "ccw_leading_leaf_offset_degrees": [
+      [
+        44.85143504433721,
+        44.85112569605107,
+        44.85036984429331
+      ],
+      [
+        44.98906240596563,
+        44.988714423264355,
+        44.987797158528906
+      ],
+      [
+        45.12095525713333,
+        45.11813236122477,
+        45.117689213958805
+      ]
+    ],
+    "minimum_angular_variance_share_m2": [
+      0.9999587540902741,
+      0.9998566084165385,
+      0.9994156392675841
+    ],
+    "unique_dominant_orders": [
+      2
+    ],
+    "max_abs_winding": 2.8216379205344743e-16,
+    "instantaneous_clock_max_abs_deg": [
+      0.9722590297035637,
+      3.9306073380713666,
+      8.947456366523657
+    ],
+    "snapshot_lead_spin": -104.27456304829991,
+    "snapshot_exact_spin": -109.33033850658741,
+    "snapshot_fraction_of_exact": 0.9537568846182354,
+    "ratio_of_mean_spins": 0.954123913213239,
+    "same_times_ratio_range": [
+      0.9531380963365736,
+      0.9541307299170269,
+      0.9549382696212412
+    ],
+    "thin_exact_fraction_of_native": 0.9987228801632081,
+    "aspect_ratio_median": 1.7835868851506462,
+    "reference_earlier_marks": {
+      "1000": {
+        "aspect": 4.027878466954478,
+        "measured_over_rule_at_2": 1.1165787366524043
+      },
+      "20000": {
+        "aspect": 3.089111676963017,
+        "measured_over_rule_at_2": 1.0494741840301063
+      }
+    }
+  },
+  "spin_budget": {
+    "time_start": 40.0,
+    "time_stop": 278.0,
+    "aperture": 11.9,
+    "samples": 120,
+    "exact_native_spin_mean": -109.33268392657902,
+    "thin_direct_pct_native": 99.87234692601582,
+    "positive_frequency_bands": [
+      {
+        "band": [
+          1.2,
+          2.4
+        ],
+        "lead_pct_native": 95.4122822075256,
+        "envelope_amplitude_pct_native": 3.061629383183082,
+        "local_frequency_correction_pct_native": 1.409638319957233,
+        "band_total_pct_native": 99.88354991066589
+      },
+      {
+        "band": [
+          4.35,
+          5.75
+        ],
+        "lead_pct_native": 0.005193747531967463,
+        "envelope_amplitude_pct_native": 0.0007060936174735255,
+        "local_frequency_correction_pct_native": 0.010644270246189434,
+        "band_total_pct_native": 0.01654411139563042
+      },
+      {
+        "band": [
+          7.4,
+          9.35
+        ],
+        "lead_pct_native": 0.000990141516971928,
+        "envelope_amplitude_pct_native": 2.1888264882759445e-05,
+        "local_frequency_correction_pct_native": 0.00399572667768958,
+        "band_total_pct_native": 0.005007756459544268
+      }
+    ],
+    "sum_bands_pct_native": 99.90510177852107
+  }
+}

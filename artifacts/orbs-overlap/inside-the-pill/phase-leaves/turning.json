@@ -1,0 +1,38 @@
+{
+  "1000-f": {
+    "exact": -704.699646511302,
+    "phase_only": -665.3228045153224,
+    "rigid_rotation_term": -39.44182992888235,
+    "phase_only_pct": 94.41225177408288,
+    "amplitude_rotation_pct": 3.109916800302911,
+    "phase_pattern_rotation_pct": 2.4870535010366366,
+    "sum_pct": 100.00922207542243
+  },
+  "20000-f": {
+    "exact": -447.5781233972986,
+    "phase_only": -423.5701652677615,
+    "rigid_rotation_term": -23.210864416406988,
+    "phase_only_pct": 94.63602958354913,
+    "amplitude_rotation_pct": 2.9748708629830363,
+    "phase_pattern_rotation_pct": 2.2110091438920003,
+    "sum_pct": 99.82190959042417
+  },
+  "80000-f": {
+    "exact": -110.01192355427094,
+    "phase_only": -104.87014289327902,
+    "rigid_rotation_term": -4.896111428987074,
+    "phase_only_pct": 95.32616056980827,
+    "amplitude_rotation_pct": 3.0449195004284806,
+    "phase_pattern_rotation_pct": 1.4056084703616418,
+    "sum_pct": 99.77668854059837
+  },
+  "80000-h": {
+    "exact": -109.33033850658741,
+    "phase_only": -104.27456304829992,
+    "rigid_rotation_term": -4.875040651616615,
+    "phase_only_pct": 95.37568846182356,
+    "amplitude_rotation_pct": 3.0518262539430676,
+    "phase_pattern_rotation_pct": 1.4071745304758732,
+    "sum_pct": 99.83468924624249
+  }
+}

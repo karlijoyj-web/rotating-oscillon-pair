@@ -1,0 +1,62 @@
+{
+  "source": "g123-b11.89-h-t80000-s1.npz",
+  "rows": [
+    {
+      "age": 1000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 2.2737367544323206e-12,
+      "absolute_spin_difference": 8.185452315956354e-12
+    },
+    {
+      "age": 2400,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 9.094947017729282e-13,
+      "absolute_spin_difference": 3.069544618483633e-12
+    },
+    {
+      "age": 10000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 1.3642420526593924e-12,
+      "absolute_spin_difference": 1.1368683772161603e-12
+    },
+    {
+      "age": 20000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 2.2737367544323206e-12,
+      "absolute_spin_difference": 5.9685589803848416e-12
+    },
+    {
+      "age": 40000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 9.549694368615746e-12,
+      "absolute_spin_difference": 1.1880274541908875e-11
+    },
+    {
+      "age": 60000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 6.59383658785373e-12,
+      "absolute_spin_difference": 7.617018127348274e-12
+    },
+    {
+      "age": 70000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 1.057287590811029e-11,
+      "absolute_spin_difference": 8.782308213994838e-12
+    },
+    {
+      "age": 80000,
+      "differing_pixels": 0,
+      "max_count_difference": 0,
+      "absolute_energy_difference": 1.2732925824820995e-11,
+      "absolute_spin_difference": 8.398615136684384e-12
+    }
+  ],
+  "pixels_per_map": 38400
+}
