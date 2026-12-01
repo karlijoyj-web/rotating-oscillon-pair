@@ -1,0 +1,785 @@
+{
+  "first_radial_sample": 0.05,
+  "original_wall": {
+    "slope_128": {
+      "initializer": "radial endpoint",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.01547781390069317,
+      "inside": 1,
+      "zeroed": 0,
+      "whole_launch_energy": 923.4548254195271,
+      "samples": [
+        {
+          "node": 54088,
+          "rest_radius": 0.01547781390069317,
+          "x_from_centre": 0.0,
+          "height_above_wall": 38.37988005830351,
+          "original_q": -2.410058230789086,
+          "original_p": -3.252690439981073,
+          "filled_q": -2.410058230789086,
+          "filled_p": -3.252690439981073
+        }
+      ]
+    },
+    "slope_128_fine": {
+      "initializer": "radial endpoint",
+      "L": 128,
+      "nx": 480,
+      "minimum_radius": 0.003594428735509509,
+      "inside": 1,
+      "zeroed": 0,
+      "whole_launch_energy": 923.4680361434523,
+      "samples": [
+        {
+          "node": 121452,
+          "rest_radius": 0.003594428735509509,
+          "x_from_centre": 0.0,
+          "height_above_wall": 38.404672823597,
+          "original_q": -2.410058230789086,
+          "original_p": -3.252690439981073,
+          "filled_q": -2.410058230789086,
+          "filled_p": -3.252690439981073
+        }
+      ]
+    },
+    "slope_64": {
+      "initializer": "radial endpoint",
+      "L": 64,
+      "nx": 160,
+      "minimum_radius": 0.03628240022339014,
+      "inside": 1,
+      "zeroed": 0,
+      "whole_launch_energy": 924.5550977547465,
+      "samples": [
+        {
+          "node": 13604,
+          "rest_radius": 0.03628240022339014,
+          "x_from_centre": 0.0,
+          "height_above_wall": 19.152846247002202,
+          "original_q": -2.410058230789086,
+          "original_p": -3.252690439981073,
+          "filled_q": -2.410058230789086,
+          "filled_p": -3.252690439981073
+        }
+      ]
+    },
+    "flat_012": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.02746322322112003,
+      "inside": 1,
+      "zeroed": 1,
+      "whole_launch_energy": 549.4940721779574,
+      "samples": [
+        {
+          "node": 30013,
+          "rest_radius": 0.02746322322112003,
+          "x_from_centre": 0.0,
+          "height_above_wall": 19.972735229004712,
+          "original_q": 0.0,
+          "original_p": 0.0,
+          "filled_q": -0.30752418368245266,
+          "filled_p": 5.161015509274966
+        }
+      ]
+    },
+    "flat_012_fine": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 480,
+      "minimum_radius": 0.06922419666185388,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 549.9969269144517,
+      "samples": []
+    },
+    "flat_006": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.09448476120717769,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 546.9805202048078,
+      "samples": []
+    },
+    "flat_024": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.09718577345534277,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 562.4643342710713,
+      "samples": []
+    },
+    "flat_rest": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.0797300147209512,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 544.9962103546611,
+      "samples": []
+    }
+  },
+  "flight_calibrations": {
+    "0.12": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.06132443048846178,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 549.9827257836216,
+      "samples": []
+    },
+    "0.24": {
+      "initializer": "boost",
+      "L": 128,
+      "nx": 320,
+      "minimum_radius": 0.06271424991990028,
+      "inside": 0,
+      "zeroed": 0,
+      "whole_launch_energy": 562.4342709509219,
+      "samples": []
+    }
+  },
+  "cartesian_controls": {
+    "wall-0.12-h20-c": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14193697156168658,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 549.9976332759159
+    },
+    "free-0.12-h20-c": {
+      "mode": "free",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14193697156168658,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 549.9976675170177
+    },
+    "pair-0.12-h20-c": {
+      "mode": "pair",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14193697156168658,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1099.99557407458
+    },
+    "inverted-0.12-h20-c": {
+      "mode": "inverted",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14193697156168658,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1099.995095993395
+    },
+    "wall-0.24-h26-c": {
+      "mode": "wall",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1435660316124126,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.489131797673
+    },
+    "free-0.24-h26-c": {
+      "mode": "free",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1435660316124126,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.4891382067892
+    },
+    "pair-0.24-h26-c": {
+      "mode": "pair",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1435660316124126,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1124.9782772350281
+    },
+    "inverted-0.24-h26-c": {
+      "mode": "inverted",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1435660316124126,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1124.9782755921292
+    },
+    "wall-0.126-h20-c": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14199056706108237,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4135165840744
+    },
+    "wall-0.15-h20-c": {
+      "mode": "wall",
+      "speed": 0.15,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14223283386100452,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 552.2884324621069
+    },
+    "wall-0.18-h20-c": {
+      "mode": "wall",
+      "speed": 0.18,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1426003124512779,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 555.1187423034036
+    },
+    "wall-0.21-h20-c": {
+      "mode": "wall",
+      "speed": 0.21,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14304315897311695,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 558.5081731963063
+    },
+    "wall-0.24-h20-c": {
+      "mode": "wall",
+      "speed": 0.24,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.1435660316124126,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.4891078121414
+    },
+    "long-0.12-phase0-c": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14193697156168658,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 549.9976332759159
+    },
+    "long-0.12-phase45-c": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 45,
+      "minimum_radius": 0.14193697156168814,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0493186644451
+    },
+    "long-0.12-phase90-c": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 90,
+      "minimum_radius": 0.14193697156168814,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0960070722597
+    },
+    "long-0.12-phase135-c": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 135,
+      "minimum_radius": 0.14193697156168814,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0649712151053
+    },
+    "long-0.123-phase0-c": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14196342496082465,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.202943224364
+    },
+    "long-0.123-phase45-c": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 45,
+      "minimum_radius": 0.1419634249608262,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.2518037519302
+    },
+    "long-0.123-phase90-c": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 90,
+      "minimum_radius": 0.1419634249608262,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.2986441874975
+    },
+    "long-0.123-phase135-c": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 135,
+      "minimum_radius": 0.1419634249608262,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.26753404828
+    },
+    "long-0.126-phase0-c": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 0,
+      "minimum_radius": 0.14199056706108237,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4135165840744
+    },
+    "long-0.126-phase45-c": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 45,
+      "minimum_radius": 0.1419905670610839,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4601056295846
+    },
+    "long-0.126-phase90-c": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 90,
+      "minimum_radius": 0.1419905670610839,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.5063197878709
+    },
+    "long-0.126-phase135-c": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.2,
+      "phase_deg": 135,
+      "minimum_radius": 0.1419905670610839,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.475749735976
+    },
+    "wall-0.12-h20-f": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09462464770779022,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0053105064657
+    },
+    "free-0.12-h20-f": {
+      "mode": "free",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09462464770779022,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0053471856436
+    },
+    "pair-0.12-h20-f": {
+      "mode": "pair",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09462464770779022,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1100.0109326681495
+    },
+    "inverted-0.12-h20-f": {
+      "mode": "inverted",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09462464770779022,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1100.0104560743305
+    },
+    "wall-0.24-h26-f": {
+      "mode": "wall",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09571068774160758,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.5145760869611
+    },
+    "free-0.24-h26-f": {
+      "mode": "free",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09571068774160758,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.5145837678732
+    },
+    "pair-0.24-h26-f": {
+      "mode": "pair",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09571068774160758,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1125.0291681599108
+    },
+    "inverted-0.24-h26-f": {
+      "mode": "inverted",
+      "speed": 0.24,
+      "height": 26,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09571068774160758,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 1125.0291669115816
+    },
+    "wall-0.126-h20-f": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09466037804072074,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4210517167711
+    },
+    "wall-0.15-h20-f": {
+      "mode": "wall",
+      "speed": 0.15,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09482188924066884,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 552.264177268533
+    },
+    "wall-0.18-h20-f": {
+      "mode": "wall",
+      "speed": 0.18,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09506687496751777,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 555.1296255010533
+    },
+    "wall-0.21-h20-f": {
+      "mode": "wall",
+      "speed": 0.21,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09536210598207713,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 558.5247245278487
+    },
+    "wall-0.24-h20-f": {
+      "mode": "wall",
+      "speed": 0.24,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09571068774160758,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 562.5145510218954
+    },
+    "long-0.12-phase0-f": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09462464770779022,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0053105064657
+    },
+    "long-0.12-phase45-f": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 45,
+      "minimum_radius": 0.09462464770779293,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.0585355519249
+    },
+    "long-0.12-phase90-f": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 90,
+      "minimum_radius": 0.09462464770779293,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.1081459303317
+    },
+    "long-0.12-phase135-f": {
+      "mode": "wall",
+      "speed": 0.12,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 135,
+      "minimum_radius": 0.09462464770779293,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.075033784874
+    },
+    "long-0.123-phase0-f": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09464228330721558,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.2106052390461
+    },
+    "long-0.123-phase45-f": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 45,
+      "minimum_radius": 0.0946422833072183,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.2612023697135
+    },
+    "long-0.123-phase90-f": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 90,
+      "minimum_radius": 0.0946422833072183,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.3105200762488
+    },
+    "long-0.123-phase135-f": {
+      "mode": "wall",
+      "speed": 0.123,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 135,
+      "minimum_radius": 0.0946422833072183,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.2778943660182
+    },
+    "long-0.126-phase0-f": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 0,
+      "minimum_radius": 0.09466037804072074,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4210517167711
+    },
+    "long-0.126-phase45-f": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 45,
+      "minimum_radius": 0.09466037804072346,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.4691881620931
+    },
+    "long-0.126-phase90-f": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 90,
+      "minimum_radius": 0.09466037804072346,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.5178539741217
+    },
+    "long-0.126-phase135-f": {
+      "mode": "wall",
+      "speed": 0.126,
+      "height": 20,
+      "dx": 0.13333333333333333,
+      "phase_deg": 135,
+      "minimum_radius": 0.09466037804072346,
+      "below_per_seed": 0,
+      "below_in_launch": 0,
+      "whole_launch_energy": 550.485680261393
+    }
+  },
+  "replays": {
+    "coarse-original": {
+      "whole_energy": 549.4940721779574,
+      "normalizer": 549.4910805544043,
+      "contact": 116.75,
+      "sustained_split": false,
+      "lowest_first400": [
+        236.0,
+        0.283887935381137
+      ],
+      "highest_250_to_500": [
+        391.25,
+        0.9342685627644547
+      ],
+      "max_gap_to_fine_after_contact_pp": 11.223029735160228,
+      "rms_gap_to_fine_after_contact_pp": 3.5221295907910326,
+      "last": [
+        700.0,
+        0.5618610893233367
+      ]
+    },
+    "coarse-constant": {
+      "whole_energy": 549.9887472041828,
+      "normalizer": 549.9857555806298,
+      "contact": 116.75,
+      "sustained_split": false,
+      "lowest_first400": [
+        236.0,
+        0.28078820116689446
+      ],
+      "highest_250_to_500": [
+        396.75,
+        0.9369431852503629
+      ],
+      "max_gap_to_fine_after_contact_pp": 0.9874353253750856,
+      "rms_gap_to_fine_after_contact_pp": 0.3894813415621503,
+      "last": [
+        700.0,
+        0.5935848740197912
+      ]
+    },
+    "coarse-quadratic": {
+      "whole_energy": 549.9887677481904,
+      "normalizer": 549.9857761246374,
+      "contact": 116.75,
+      "sustained_split": false,
+      "lowest_first400": [
+        236.0,
+        0.28078814191742385
+      ],
+      "highest_250_to_500": [
+        396.75,
+        0.9369432085856139
+      ],
+      "max_gap_to_fine_after_contact_pp": 0.9875809012344527,
+      "rms_gap_to_fine_after_contact_pp": 0.38951447317391275,
+      "last": [
+        700.0,
+        0.5935854751195745
+      ]
+    },
+    "fine-original": {
+      "whole_energy": 549.9969269144517,
+      "normalizer": 549.9939481831011,
+      "contact": 116.75,
+      "sustained_split": false,
+      "lowest_first400": [
+        236.0,
+        0.2866422228687705
+      ],
+      "highest_250_to_500": [
+        396.75,
+        0.9368739983756119
+      ],
+      "max_gap_to_fine_after_contact_pp": 0.0,
+      "rms_gap_to_fine_after_contact_pp": 0.0,
+      "last": [
+        700.0,
+        0.5950593496379624
+      ]
+    }
+  }
+}

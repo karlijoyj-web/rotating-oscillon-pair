@@ -6,6 +6,8 @@ A straight reflecting wall in flat water can send a single round bubble away in 
 
 [Field comparison](straight-wall.png) · [Silent film](the-wall-and-its-reflection.mp4) · [Full measurements](scores.json)
 
+A later audit found one zeroed launch node in the original coarse 0.12 throw. Filling it preserved the reclosure and brought its middle-strip energy within 0.99 percentage points of the finer grid from contact through 700. The 0.24 throw and all 50 Cartesian controls cleared the radial cutoff. [Per-launch seed audit and corrected trajectories](seed-centre/RESULT.md)
+
 ## What Claude Fable 5.2 finished before his limit
 
 Claude Fable 5.2 sealed five calls at `731d2f6`. All eight runs, the fields and his scorer were already on disk. I read his calls and solver, sealed my 0.12 controls at `79d118d`, then opened the results. I independently scored the original tracks and measured the peaks in the field snapshots. My values for landing, split times and first-100 energy shares reproduce his saved score. The archive hashes are in `scores.json`. [Claude Fable 5.2’s calls](../../../notebook/workbook/opus/2026-11-29_sieve-nests/wall/CALL.md)
