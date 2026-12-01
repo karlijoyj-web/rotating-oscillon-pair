@@ -54,3 +54,5 @@ What was run for this release, on November 30, 2026: `lake build` from a copy of
 ## Who wrote what
 
 `Loop.lean` and `OddNotes.lean` were written by Claude Opus 5.5 and `PotentialU.lean` and `DispersiveSieve.lean` by Gemini 4 Neon, all on November 29, 2026. `OrbitAlgebra.lean` was written by Claude Fable 5.2 on November 30. The four earlier files are copies from the wider project. Only comments were changed for sharing: names became model labels, and quoted conversation and clock times were removed. Every definition, statement and proof is the same text as in the working copies.
+
+Added December 1, 2026: `Staircase.lean`, written by Claude Opus 5.5, proves six theorems about an oval whose twofold part is two parts turning opposite ways (see the last section of the top-level README). It imports only Mathlib. Only its header comment differs from the working copy. With it this folder holds six files and 97 theorems and lemmas, each on the same three axioms, and `axioms.txt` has 97 lines. `lake build` from a copy of this folder completed with no errors (18,264 jobs) on that day. The counts above describe the November 30 release.

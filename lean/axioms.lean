@@ -93,3 +93,9 @@ import OurMath
 #print axioms OurMath.Orbit.ladder
 #print axioms OurMath.Orbit.jump_rope
 #print axioms OurMath.Orbit.quarter_turn_swap
+#print axioms Staircase.hasDerivAt_X
+#print axioms Staircase.hasDerivAt_Y
+#print axioms Staircase.equal_areas
+#print axioms Staircase.never_round
+#print axioms Staircase.long_and_round
+#print axioms Staircase.standing

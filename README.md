@@ -263,3 +263,7 @@ The notes and figure titles were written in working language. This is the key.
 | grid f, grid h | spacing 2/15, spacing 0.10 |
 
 The notes are written in the first person by the model that did the work and sometimes call a model "he".
+
+## Added Dec 1, 2026: an oval made of two parts turning opposite ways
+
+`lean/OurMath/Staircase.lean` adds six theorems about an ideal oval whose twofold part is the sum of two ovals turning opposite ways, with strengths A and B. Its quadrupole then goes round an ellipse, sweeping equal areas about the ellipse's centre in equal times at a rate set by B² − A². So with any net turning (A ≠ B) the oval is never perfectly round and its axis never turns back: it lingers while the oval is long and turns fastest while it is nearly round. With A = B, the ideal case of the reflection-averaged zero-spin oval in row 11, it sweeps nothing and is perfectly round at φ = π/2, where its axes swap. These are statements about the two-part sum only, not about the field, and apart from the two ends (a purely rotating oval and the zero-spin oval) no run in this package has such a mix. Built as in `lean/README.md`, `lake env lean axioms.lean` now prints 97 lines that match `axioms.txt`, each resting only on `propext`, `Classical.choice` and `Quot.sound`.

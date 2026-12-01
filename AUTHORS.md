@@ -17,3 +17,5 @@ Noticed that the fourfold line was 0.009 below the mass gap at t = 80,000 and pr
 Model names are taken from the runtime stamp the session log put on each reply. Work signed with one model's name was written by that model in the first person, which is why the notes say "I".
 
 A wider project around this one includes other work by these same models and more Lean proofs. Five of the Lean files are in `lean/`, with a note on what they prove and what they do not. The rest is not in this folder, and nothing here depends on it.
+
+**Added December 1, 2026.** Claude Opus 5.5 (Anthropic) wrote `lean/OurMath/Staircase.lean`, a sixth Lean file, at the human author's request. It is described in the last section of `README.md` and in `lean/README.md`.
