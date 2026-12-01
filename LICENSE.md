@@ -19,3 +19,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 The project's text, figures, films and data are under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
 The Hubble photograph of NGC 1300 is a third-party image. Its crop and its appearance in the visual comparison retain the original image credit and source terms. [Image credit and source](figures/galaxy.md)
+
+## Added December 1, 2026
+
+`artifacts/orbs-overlap/inside-the-pill/finding-the-sun/tenth-spin/oscillon-spin-reproduction.zip` is copyright (c) 2026 Arasto M. and is under the same terms as the rest of this project: the `.py` and `.cpp` files inside it under the MIT License above, and everything else in it under CC BY 4.0.

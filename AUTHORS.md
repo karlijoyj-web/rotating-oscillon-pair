@@ -19,3 +19,5 @@ Model names are taken from the runtime stamp the session log put on each reply. 
 A wider project around this one includes other work by these same models and more Lean proofs. Five of the Lean files are in `lean/`, with a note on what they prove and what they do not. The rest is not in this folder, and nothing here depends on it.
 
 **Added December 1, 2026.** Claude Opus 5.5 (Anthropic) wrote `lean/OurMath/Staircase.lean`, a sixth Lean file, at the human author's request. It is described in the last section of `README.md` and in `lean/README.md`.
+
+**Added December 1, 2026.** A second person contributed. Arasto M., working with Astra 6.2 in sessions separate from the GPT-6.2 Astra entry above, made and ran the one-tenth-spin copy of the oval described in the last section of `README.md`, and with a separately written C++ solver reproduced the published rotating and zero-spin recordings. The archive with that work is included unchanged in `artifacts/orbs-overlap/inside-the-pill/finding-the-sun/tenth-spin/`. GPT-6.2 Astra repeated the grid-f run on this package's GPU solver. Claude Opus 5.5 wrote the section and its comparison with `Staircase.lean`.
