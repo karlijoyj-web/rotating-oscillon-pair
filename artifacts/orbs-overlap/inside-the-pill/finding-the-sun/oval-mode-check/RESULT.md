@@ -29,7 +29,7 @@ The two preparations come from the same saved remnant at age 1,200,000 on each m
 
 | Mesh | Rotating 360° period | Four full-strength swaps | Four half-strength swaps | Four quarter-strength swaps |
 |---|---:|---:|---:|---:|
-| 2/15 | 203.106 | 207.231 | 201.515 | 200.804 |
+| 2/15 | 203.106 | 207.231 | 201.515 | 200.805 |
 | 0.10 | 202.791 | 206.846 | 201.276 | 200.467 |
 
 The half-strength standing preparation comes closest on both meshes. The quarter-strength equivalent period is 1.13–1.15% shorter than the rotating period. The difference has the same sign in the early and late subwindows. Its origin remains open. The rotating comparison retains the full initial spin at every standing amplitude.
