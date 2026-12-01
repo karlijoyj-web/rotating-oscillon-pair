@@ -8,11 +8,9 @@ Made by one person working with AI models, with no physicist in the loop. Most o
 
 Can two initially round oscillons catch each other in a glancing encounter and leave a spinning remnant in a single real scalar field? At the baseline speed, the two energy peaks orbit for hundreds of turns as their separation shrinks. Between times 280,000 and 320,000 they become one peak. The resulting oval still turns at the last observation, 4.12 million time units on the 2/15 mesh. [Separation and rotation history](figures/02-inspiral.png)
 
-![Hubble’s NGC 1300 on the left and the simulated oscillon energy density on the right. In both, two arms curl away from the ends of a bright central bar.](figures/galaxy-and-oscillon.png)
+![Two energy peaks orbiting each other, one recorded lap from earlier in the run, on repeat.](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif)
 
-*The resemblance is in the shape of the bar and its two curved arms. The panels have independent scales.* [Image notes and Hubble credit](figures/galaxy.md)
-
-[**Watch the pair rotate**](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif) (one recorded lap from earlier in the run) · [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
+*One recorded lap from earlier in the run, on repeat.* [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
 
 <a id="the-system"></a>
 
@@ -130,6 +128,10 @@ The bump just above the mass gap follows the Hann-window sidelobe of the strong 
 ![Figure 6. Free releases of a full oval, a half oval and the angularly averaged core.](figures/06-standing-oscillation.png)
 
 </details>
+
+![Hubble’s NGC 1300 on the left and the simulated oscillon energy density on the right. In both, two arms curl away from the ends of a bright central bar.](figures/galaxy-and-oscillon.png)
+
+*The resemblance is in the shape of the bar and its two curved arms. The panels have independent scales.* [Image notes and Hubble credit](figures/galaxy.md)
 
 ## Scoreboard
 
