@@ -27,23 +27,37 @@ class Experiment:
     angle: float = 0.
     half_shift: bool = False
     invert: bool = False
-    center: str = 'original'
+    center: str = 'quadratic'
+
+    @classmethod
+    def from_record(cls, encoded):
+        fields = json.loads(encoded)
+        # The first recordings predate the centre option and used the original seed.
+        fields.setdefault('center', 'original')
+        return cls(**fields)
 
 
 CASES = [
-    Experiment('baseline'), Experiment('clock-plus', phase=15.6),
-    Experiment('clock-minus', phase=-15.6), Experiment('fast-corrected', .123123, 15.6),
-    Experiment('clock-quarter', phase=90), Experiment('clock-half', phase=180),
-    Experiment('midpoint', .1229385), Experiment('lower-quarter', .12290775),
-    Experiment('upper-quarter', .12296925), Experiment('slower', .122877),
-    Experiment('fast', .123123), Experiment('rotated', angle=45),
-    Experiment('translated', half_shift=True), Experiment('both', angle=45, half_shift=True),
-    Experiment('sign-inverse', invert=True),
+    Experiment('baseline', center='original'),
+    Experiment('clock-plus', phase=15.6, center='original'),
+    Experiment('clock-minus', phase=-15.6, center='original'),
+    Experiment('fast-corrected', .123123, 15.6, center='original'),
+    Experiment('clock-quarter', phase=90, center='original'),
+    Experiment('clock-half', phase=180, center='original'),
+    Experiment('midpoint', .1229385, center='original'),
+    Experiment('lower-quarter', .12290775, center='original'),
+    Experiment('upper-quarter', .12296925, center='original'),
+    Experiment('slower', .122877, center='original'),
+    Experiment('fast', .123123, center='original'),
+    Experiment('rotated', angle=45, center='original'),
+    Experiment('translated', half_shift=True, center='original'),
+    Experiment('both', angle=45, half_shift=True, center='original'),
+    Experiment('sign-inverse', invert=True, center='original'),
 ]
 
 ADDITIONAL = [
-    Experiment('fast-matched', .123123, 9.855),
-    Experiment('fast-pericentre', .123123, 17.25),
+    Experiment('fast-matched', .123123, 9.855, center='original'),
+    Experiment('fast-pericentre', .123123, 17.25, center='original'),
     Experiment('smooth-baseline', center='quadratic'), Experiment('flat-baseline', center='constant'),
     Experiment('smooth-slower', .122877, center='quadratic'), Experiment('smooth-midpoint', .1229385, center='quadratic'),
     Experiment('smooth-fast', .123123, center='quadratic'),
@@ -59,7 +73,6 @@ def fill_inner_radius(layers, case):
     gamma=1/np.sqrt(1-case.speed**2)
     before=collide.wave.acceleration(now,dx)
     dq,dp=np.zeros_like(beta),np.zeros_like(beta)
-    assert not case.invert
     shift=dx/2 if case.half_shift else 0.
     xx,yy=np.meshgrid(x-shift,y-shift)
     theta=np.deg2rad(case.angle)
@@ -97,24 +110,25 @@ def make_layers(grid, case):
     cfg = replace(collide.glancing_launch('g123-b11.89-h'), grid=grid, speed=case.speed)
     if not (case.phase or case.angle or case.half_shift):
         x, y, dx, dt, beta, relax, now, old = collide.initial_state(cfg)
-        if case.invert:
-            now, old = -now, -old
-        layers=(x, y, dx, dt, beta, relax, now, old)
-        return layers if case.center=='original' else fill_inner_radius(layers,case)
-    x, y, dx, dt, beta, relax = geometry(grid)
-    shift = dx/2 if case.half_shift else 0.
-    xx, yy = np.meshgrid(x-shift, y-shift)
-    angle = np.deg2rad(case.angle)
-    across = np.cos(angle)*xx + np.sin(angle)*yy
-    along = -np.sin(angle)*xx + np.cos(angle)*yy
-    field, velocity = collide.wave.shifted_breath(across-cfg.offset/2, along, cfg.height, cfg.speed, case.phase)
-    other_field, other_velocity = collide.wave.shifted_breath(across+cfg.offset/2, -along, cfg.height, cfg.speed, case.phase)
-    field += other_field
-    velocity += other_velocity
-    now = np.pad(field, 1, mode='edge')
-    old = np.pad(field - dt*velocity/beta + .5*dt**2*collide.wave.acceleration(now, dx), 1, mode='edge')
-    layers=(x, y, dx, dt, beta, relax, now, old)
-    return layers if case.center=='original' else fill_inner_radius(layers,case)
+    else:
+        x, y, dx, dt, beta, relax = geometry(grid)
+        shift = dx/2 if case.half_shift else 0.
+        xx, yy = np.meshgrid(x-shift, y-shift)
+        angle = np.deg2rad(case.angle)
+        across = np.cos(angle)*xx + np.sin(angle)*yy
+        along = -np.sin(angle)*xx + np.cos(angle)*yy
+        field, velocity = collide.wave.shifted_breath(across-cfg.offset/2, along, cfg.height, cfg.speed, case.phase)
+        other_field, other_velocity = collide.wave.shifted_breath(across+cfg.offset/2, -along, cfg.height, cfg.speed, case.phase)
+        field += other_field
+        velocity += other_velocity
+        now = np.pad(field, 1, mode='edge')
+        old = np.pad(field - dt*velocity/beta + .5*dt**2*collide.wave.acceleration(now, dx), 1, mode='edge')
+    layers = (x, y, dx, dt, beta, relax, now, old)
+    if case.center != 'original':
+        fill_inner_radius(layers, case)
+    if case.invert:
+        return x, y, dx, dt, beta, relax, -now, -old
+    return layers
 
 
 def write_arrays(path, compressed=True, **arrays):
@@ -130,13 +144,14 @@ def run_case(grid, case, stop, out, restart):
     previous = HORIZONS[index-1] if index else 0
     if target.exists():
         with np.load(target) as saved:
-            assert saved['rows'][-1,0] == stop and Experiment(**json.loads(saved['case'].item())) == case
+            assert saved['rows'][-1,0] == stop and Experiment.from_record(saved['case'].item()) == case
         return
     if previous:
         prior = out / f'{label}-{previous}.npz'
         if not prior.exists():
             return
         with np.load(prior) as saved:
+            assert Experiment.from_record(saved['case'].item()) == case
             if saved['rows'][-1,1] < .9*saved['launch'][0]:
                 return
     x, y, dx, dt, beta, relax, now, old = make_layers(grid, case)

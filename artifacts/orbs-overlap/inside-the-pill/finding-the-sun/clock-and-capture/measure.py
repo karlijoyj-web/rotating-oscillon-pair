@@ -102,7 +102,7 @@ def read_launches(records):
                 with np.load(path) as data:
                     segment=data['rows']
                     assert segment[-1,0]==stop and np.all(np.diff(segment[:,0])==10)
-                    assert data['grid'].item()==grid and Experiment(**json.loads(data['case'].item()))==case
+                    assert data['grid'].item()==grid and Experiment.from_record(data['case'].item())==case
                     if timeline:
                         np.testing.assert_array_equal(timeline[-1][-1],segment[0])
                         segment=segment[1:]
