@@ -2,6 +2,8 @@
 
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
+Made by one person working with AI models, with no physicist in the loop. Most of the separate effects are already published (see [Prior work](#prior-work)).
+
 ## Physical question and observed sequence
 
 Can two initially round oscillons catch each other in a glancing encounter and leave a spinning remnant in a single real scalar field? At the baseline speed, the two energy peaks orbit for hundreds of turns as their separation shrinks. Between times 280,000 and 320,000 they become one peak. The resulting oval still turns at the last observation, 4.12 million time units on the 2/15 mesh. [Separation and rotation history](figures/02-inspiral.png)
