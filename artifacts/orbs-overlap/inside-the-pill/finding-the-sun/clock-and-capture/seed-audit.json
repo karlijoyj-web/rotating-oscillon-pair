@@ -1,0 +1,254 @@
+{
+  "c": {
+    "baseline": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.11035675795622178,
+      "original_E0": 1100.4118256791944,
+      "original_J0": -803.5374697289429,
+      "constant": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      },
+      "quadratic": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.05499999999999883,
+      "original_E0": 1100.4119984893318,
+      "original_J0": -803.5372370212306
+    },
+    "rotated": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.06027843218559248,
+      "original_E0": 1100.4151436532698,
+      "original_J0": -803.6777105862379
+    },
+    "both": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.08262906894423373,
+      "original_E0": 1100.415743330695,
+      "original_J0": -803.6785315392395
+    }
+  },
+  "f": {
+    "baseline": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.06818231776839534,
+      "original_E0": 1100.4202813841948,
+      "original_J0": -804.2174135215465,
+      "constant": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      },
+      "quadratic": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.054999999999999716,
+      "original_E0": 1100.4208011909195,
+      "original_J0": -804.2177590374154
+    },
+    "rotated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.013618489546925176,
+      "original_E0": 1100.2987816872283,
+      "original_J0": -803.5792999579742
+    },
+    "both": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.08262906894423362,
+      "original_E0": 1100.4221792683675,
+      "original_J0": -804.279952368743
+    }
+  },
+  "h": {
+    "baseline": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.05063006524439654,
+      "original_E0": 1100.421723229832,
+      "original_J0": -804.4538408444154,
+      "constant": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      },
+      "quadratic": {
+        "energy_change": 0.0,
+        "angular_momentum_change": 0.0,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 0.0,
+        "largest_restored_field": 0.0,
+        "largest_restored_velocity": 0.0
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.04499999999999904,
+      "original_E0": 1100.4955012906426,
+      "original_J0": -804.0670894518427
+    },
+    "rotated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.012398354623406015,
+      "original_E0": 1100.4736563836454,
+      "original_J0": -804.0944859874592
+    },
+    "both": {
+      "cells_below_first_radius": 0,
+      "minimum_rest_radius": 0.06027843218558907,
+      "original_E0": 1100.4294169349992,
+      "original_J0": -804.4950511975348
+    }
+  },
+  "x": {
+    "baseline": {
+      "cells_below_first_radius": 4,
+      "minimum_rest_radius": 0.043006723244828717,
+      "original_E0": 1100.582878413609,
+      "original_J0": -804.1792332310423,
+      "constant": {
+        "energy_change": -0.1677823512195573,
+        "angular_momentum_change": -0.37953136869487025,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 8.881784197001252e-16,
+        "largest_restored_field": 0.31602081027167883,
+        "largest_restored_velocity": 5.170493442093644
+      },
+      "quadratic": {
+        "energy_change": -0.16777676332276314,
+        "angular_momentum_change": -0.3795354698584106,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 8.881784197001252e-16,
+        "largest_restored_field": 0.31602438915465086,
+        "largest_restored_velocity": 5.170586867561587
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.024999999999999467,
+      "original_E0": 1100.604847642936,
+      "original_J0": -804.3246420073125
+    },
+    "rotated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.026003823616610088,
+      "original_E0": 1100.5563950766746,
+      "original_J0": -804.3374667301393
+    },
+    "both": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.03198667891178683,
+      "original_E0": 1100.6405982390888,
+      "original_J0": -804.337608507311
+    }
+  },
+  "z": {
+    "baseline": {
+      "cells_below_first_radius": 4,
+      "minimum_rest_radius": 0.03997028622281993,
+      "original_E0": 1100.7001959730005,
+      "original_J0": -804.3639229189965,
+      "constant": {
+        "energy_change": -0.2713462512983824,
+        "angular_momentum_change": -0.2638161868901534,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 8.881784197001252e-16,
+        "largest_restored_field": 0.31179212711285453,
+        "largest_restored_velocity": 5.169836933687606
+      },
+      "quadratic": {
+        "energy_change": -0.2713406532943736,
+        "angular_momentum_change": -0.2638202984809368,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 1.7763568394002505e-15,
+        "largest_restored_field": 0.31179704180522877,
+        "largest_restored_velocity": 5.169940279977091
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.011666666666664938,
+      "original_E0": 1100.6469199289354,
+      "original_J0": -804.4528092277161
+    },
+    "rotated": {
+      "cells_below_first_radius": 4,
+      "minimum_rest_radius": 0.03535752357682443,
+      "original_E0": 1100.67359807296,
+      "original_J0": -804.4830456138911
+    },
+    "both": {
+      "cells_below_first_radius": 2,
+      "minimum_rest_radius": 0.013618489546922226,
+      "original_E0": 1100.665308825976,
+      "original_J0": -804.4679362135863
+    }
+  },
+  "0.05": {
+    "baseline": {
+      "cells_below_first_radius": 8,
+      "minimum_rest_radius": 0.03216521221231015,
+      "original_E0": 1100.8409673030692,
+      "original_J0": -804.3921584846065,
+      "constant": {
+        "energy_change": -0.409821094425979,
+        "angular_momentum_change": -0.296116602259076,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 1.7763568394002505e-15,
+        "largest_restored_field": 0.3065062731643196,
+        "largest_restored_velocity": 5.169016298180066
+      },
+      "quadratic": {
+        "energy_change": -0.40981242116640715,
+        "angular_momentum_change": -0.29612294651860793,
+        "outside_mask_max_field_change": 0.0,
+        "outside_mask_max_velocity_change": 2.6645352591003757e-15,
+        "largest_restored_field": 0.30651415169509116,
+        "largest_restored_velocity": 5.1691489547645295
+      }
+    },
+    "translated": {
+      "cells_below_first_radius": 4,
+      "minimum_rest_radius": 0.004999999999999005,
+      "original_E0": 1100.8015109361615,
+      "original_J0": -804.4902846885515
+    },
+    "rotated": {
+      "cells_below_first_radius": 8,
+      "minimum_rest_radius": 0.02498804791764333,
+      "original_E0": 1100.8078094704354,
+      "original_J0": -804.400373886622
+    },
+    "both": {
+      "cells_below_first_radius": 6,
+      "minimum_rest_radius": 0.012398354623405636,
+      "original_E0": 1100.951618874797,
+      "original_J0": -804.4500477632182
+    }
+  }
+}
