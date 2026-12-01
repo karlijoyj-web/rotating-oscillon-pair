@@ -2,7 +2,9 @@
 
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
-In this simulation, two round pulses of energy skim past each other, get caught in orbit, and merge into a spinning oval.
+## Physical question and observed sequence
+
+Can two initially round oscillons catch each other in a glancing encounter and leave a spinning remnant in a single real scalar field? At the baseline speed, the two energy peaks orbit for hundreds of turns as their separation shrinks. Between times 280,000 and 320,000 they become one peak. The resulting oval still turns at the last observation, 4.12 million time units on the 2/15 mesh. [Separation and rotation history](figures/02-inspiral.png)
 
 ![Hubble’s NGC 1300 on the left and the simulated oscillon energy density on the right. In both, two arms curl away from the ends of a bright central bar.](figures/galaxy-and-oscillon.png)
 
@@ -10,7 +12,48 @@ In this simulation, two round pulses of energy skim past each other, get caught 
 
 [**Watch the pair rotate**](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif) (one recorded lap from earlier in the run) · [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
 
-## What failed and what is weak
+<a id="the-system"></a>
+
+## Equation and preparation
+
+The real scalar field u(x, y, t) evolves with c = 1 according to
+
+    u_tt = ∇²u − 3.24 u + 0.30 u³ − 0.03 u⁵
+
+The potential is V(u) = 1.62 u² − 0.075 u⁴ + 0.005 u⁶ and the mass is m = 1.8. Free waves propagate only at angular frequencies above 1.8.
+
+Scaling x and t by 1.8 and writing u = √21.6 ϕ gives ϕ_tt − ∇²ϕ + ϕ − 2ϕ³ + 3gϕ⁵ = 0 with **g = 1.44**. This is equation 2.6 of Wang, Xie and Zhou. Times below use the original units. Multiply them by 1.8 for units of 1/m. [Algebraic check](lean/OurMath/OrbitAlgebra.lean) · [Model and coupling comparison](#prior-work)
+
+The round oscillon in this model has centre amplitude about 3.1 and frequency about 1.66 to 1.68, roughly 0.93 m.
+
+**The launch.** Two identical radial profiles start at (5.945, 20) and (−5.945, −20), moving toward each other along opposite vertical directions. The input Lorentz boost parameter is 0.123 and the impact parameter is 11.89. The boost samples the radial field and its derivative on a tilted rest-frame time slice. The two clocks initially have the same phase. Changing speed can change the common phase at first encounter even at zero relative phase. Launch energy is about 1100.4 and angular momentum about −804. [Initial fields](artifacts/orbs-overlap/two-orbiting/collide.py) · [Boost and radial history](notebook/workbook/opus/2026-11-29_sieve-nests/wall/throw.py)
+
+**Numerics.** The long runs use five-point leapfrog finite differences on uniform meshes of spacing 2/15 or 0.10 with a time step one quarter of the spacing. The early capture controls span 0.20 to 0.05 and include a separate nine-point solver. The box is 128 by 192 with absorbing strips at the edges. On the grid the propagation threshold is 2 asin(0.9 δt)/δt, which is 1.80027 and 1.80015 for the two spacings.
+
+## Strongest evidence
+
+- **Capture survives changes in speed, mesh and evolution method.** At five sampled speeds, two maxima remain after 79.34–79.58 turns at time 20,000 on both primary meshes. At the baseline speed two separately written solvers each resolve 8.42 turns by time 2,400 on each mesh and retain 97.49–97.59% of the launch energy inside radius 16. [Speed scan and solver comparison](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/RESULT.md)
+
+- **The peaks draw together while the whole shape turns.** The energy peaks are 13.8 units apart at time 1,000 and 4.48 apart on the native grid at 80,000. The period falls from about 277 on the first lap to 211 at 80,000. The merged remnant has one energy maximum and a measurable rotating oval. [Inspiral](figures/02-inspiral.png) · [Merger and late shape](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/RESULT.md)
+
+- **The late oval loses spin as it rounds.** On both meshes from 400,000 to 1,600,000, a constant times the squared normalized energy quadrupole reproduces the core spin magnitude to within 2.9%. The early orbit follows a different relation. On the 2/15 grid from 1.2 to 4.12 million, the spin and squared quadrupole retain 47.35% and 49.73% of their respective starting values while the pattern turns 2.43% faster. [Saved histories and normalization](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/oval-mode-check/RESULT.md) · [Spin against squared quadrupole](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/oval-mode-check/spin-shape.png)
+
+## Three prominent limitations
+
+1. **Lattice torque contributes about 27% of the late spin loss.** In two ten-turn windows near 4.12 million, the discrete boundary flux accounts for about 73% and the measured lattice torque accounts for about 27%. The residual below 0.04% closes the budget for the computed field. The error in the continuum spin-loss rate remains unknown. [Discrete angular-momentum balance](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/DISCRETE_BALANCE.md)
+
+2. **One mesh and one symmetry-restricted solver reach 4.12 million.** The 0.10 mesh ends at 1.6 million. The accelerated runs enforce half-turn symmetry after 120,000 and 100,000 on the 2/15 and 0.10 meshes, respectively. The independent solver check covers the early orbit. The separate test with an odd perturbation follows about 100 turns. [Observation record](#what-was-observed)
+
+3. **The capture edge is open.** At speed 0.123123 the 0.10 pair separates after 2.52 turns, even with the incoming clocks matched within 0.8° at closest approach. At the same speed on 2/15, the five-point solver keeps the pair through 20,000 and the nine-point solver sees it leave the core by 2,400. The five sampled capturing speeds leave the outcomes between them unresolved. [Phase, mesh and solver tests](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/RESULT.md)
+
+## Detailed controls and reproducibility
+
+[Twelve measured observations](#what-was-observed) · [Figures and film](#figures-and-film) · [Advance calls and scores](#scoreboard) · [Replay instructions](#reproducing) · [Wall-seed audit](artifacts/orbs-overlap/round-wall/seed-centre/RESULT.md)
+
+<a id="what-failed-and-what-is-weak"></a>
+
+<details>
+<summary>Resolution checks, neighbouring launches, prediction misses and provenance</summary>
 
 1. **Five sampled speeds stay localized through 20,000 on both primary meshes (2/15 and 0.10). The faster edge moves.** The interval from 0.122877 to 0.123 was sampled every 0.00003075. At 0.123123 the 0.10 pair separates after 2.52 turns, while the five-point 2/15 run retains 92.70% of its launch energy at 20,000. Matching the faster launch’s phase at closest approach to within 0.8° preserves the mesh split at 2,400. On that same 2/15 grid the nine-point solver leaves 0.0165% inside the core at 2,400, or 0.0199% with its time step halved to match the five-point run. A finer mesh exposed a zero-filled hole inside the first radial sample of the original initializer. Filling those cells restores early baseline capture on spacings 0.08, 1/15 and 0.05. The 0.20 baseline still separates. The continuum location, width and connectedness of the capture region remain open. [Measured controls](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/RESULT.md) · [See the four-cell comparison](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/same-launch.png)
 
@@ -26,25 +69,11 @@ In this simulation, two round pulses of energy skim past each other, get caught 
 8. **Most of the separate effects are already published, and we did not find that out by ourselves.** Two AI-assisted literature searches on 30 November 2026 turned up close relatives of nearly every effect below: merger of real 2D oscillons in off-axis collisions, capture into a radiating, shrinking orbit in another model, rotation sidebands, the split of angular momentum into a phase part and a pattern part, threshold suppression, and right-angle scattering. “Prior work” identifies the passages we checked, the sources known from an abstract or a search report, and the narrower question that remains.
 9. **Who did this.** One person and AI models, with no physicist in the loop. All code was written by the models. See `AUTHORS.md`.
 
-## The system
-
-A real scalar field u(x, y, t) with c = 1:
-
-    u_tt = ∇²u − 3.24 u + 0.30 u³ − 0.03 u⁵
-
-so V(u) = 1.62 u² − 0.075 u⁴ + 0.005 u⁶ and the mass is m = 1.8. Free waves propagate only at angular frequencies above 1.8.
-
-Scaling x and t by 1.8 and writing u = √21.6 ϕ gives ϕ_tt − ∇²ϕ + ϕ − 2ϕ³ + 3gϕ⁵ = 0 with **g = 1.44**. The algebra is checked in Lean (`lean/OurMath/OrbitAlgebra.lean`). This is the model of Wang, Xie and Zhou (equation 2.6 of the arXiv version), who study g = 0.60 and 0.64. All numbers below are in the unscaled units; multiply times by 1.8 for units of 1/m.
-
-The round oscillon in this model has centre amplitude about 3.1 and frequency about 1.66 to 1.68, roughly 0.93 m.
-
-**Numerics.** The long runs use five-point leapfrog finite differences on uniform meshes of spacing 2/15 or 0.10 with a time step one quarter of the spacing. The early capture controls span 0.20 to 0.05 and include a separate nine-point solver. The box is 128 by 192 with absorbing strips at the edges. On the grid the propagation threshold is 2 asin(0.9 δt)/δt, which is 1.80027 and 1.80015 for the two spacings.
-
-**The launch.** Two identical radial profiles start at (5.945, 20) and (−5.945, −20), moving toward each other along opposite vertical directions. The input Lorentz boost parameter is 0.123 and the impact parameter is 11.89. The boost samples the radial field and its derivative on a tilted rest-frame time slice. The two clocks initially have the same phase. Changing speed can change the common phase at first encounter even at zero relative phase. Launch energy is about 1100.4 and angular momentum about −804. [Initial fields](artifacts/orbs-overlap/two-orbiting/collide.py) · [Boost and radial history](notebook/workbook/opus/2026-11-29_sieve-nests/wall/throw.py)
+</details>
 
 ## What was observed
 
-In the baseline computation two round oscillons on a glancing trajectory capture, rotate, merge into one elliptical oscillon and continue turning through 4.12 million time units on the 2/15 mesh. Five fixed speeds in a 0.1% interval were followed through 20,000 on the original pair of meshes. A second evolution operator reproduces the early baseline. The discrete evolution, including its measured numerical torque, sets the scope of the late-time observations.
+The observations below follow the baseline from a glancing collision to the last recorded turn. Core measurements use the stated aperture. The early capture controls and the long spin history cover different intervals.
 
 Unless marked, both grids agree to the digits shown, with the 2/15 grid first.
 
@@ -61,7 +90,7 @@ Unless marked, both grids agree to the digits shown, with the 2/15 grid first.
 | 9 | **Spin decay over a finite interval.** Fits of core angular momentum to t^−p from 400,000 to 1,600,000 give p = 0.568 and 0.573 on the two meshes, with RMS log residuals 0.0053 and 0.0051. From 100,000 to 400,000 both give about 0.74. The residuals measure fit quality. The lattice torque was measured at a later age, so the continuum exponent and asymptotic law remain open. | [Fits and held-out comparison](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/capture-and-spin/RESULT.md) |
 | 10 | **Endpoint of the 2/15 discrete run.** At t = 4,120,000, the core retains 77.5% of launch energy inside radius 16 and 0.99% of launch spin. Its width ratio is 1.157 and its frequency is 1.6774. It is still rotating in this symmetry-reduced, compensated-single-precision evolution. The measured grid torque contributes about 27% of the local spin loss at this age. The unrestricted continuum endpoint is unknown. | [Endpoint](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/RESULT.md) · [Late torque](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/DISCRETE_BALANCE.md) |
 | 11 | **A reflection-symmetric oval oscillates over 6,000 units.** At age 1,200,000, both the field and its centred velocity were averaged with their reflections. This sets total spin to zero, removes other reflection-odd components and lowers the initial core energy by 0.51–0.52%. The resulting oval swaps axes 116 times on both grids (median intervals 51.8 and 51.7), reaches width ratios from 1.000 to 1.21 and retains 99.9% of its initial core energy. The matched rotating copies make 29.5 and 29.6 turns. Longer-time damping and a single-mode interpretation remain open. | [Preparations and controls](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/boundary-and-oval/RESULT.md) |
-| 12 | **Reducing the standing deformation shortens the switch interval.** The median intervals for full, half and quarter amplitudes are 51.81, 50.38 and 50.20 on 2/15, and 51.71, 50.32 and 50.12 on 0.10, over 6,000 units. The fine-grid final peak width ratios for half and quarter are 1.0748 and 1.0450. The half result fell below the predicted 1.08–1.12. The fourfold projection retains 99.95% of its starting core energy and the full angular average retains 99.97%. Damping and the spatial mode remain to be measured. | [Full, half and quarter comparison](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/RESULT.md#a-quarter-strength-oval) · [Round controls](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/RESULT.md) |
+| 12 | **Reducing the standing deformation shortens the switch interval.** The median intervals for full, half and quarter amplitudes are 51.81, 50.38 and 50.20 on 2/15, and 51.71, 50.32 and 50.12 on 0.10, over 6,000 units. The fine-grid final peak width ratios for half and quarter are 1.0748 and 1.0450. The half result fell below the predicted 1.08–1.12. The fourfold projection retains 99.95% of its starting core energy and the full angular average retains 99.97%. On the matched copies the half-strength preparation comes closest to four swaps per 360° rotation. All three standing strengths reproduce the rotating twofold energy-density profile with normalized radial overlaps above 0.999 in two early windows. The linear field mode and damping remain open. | [Full, half and quarter comparison](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/clock-and-capture/RESULT.md#a-quarter-strength-oval) · [Matched clocks and radial profiles](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/oval-mode-check/RESULT.md#the-standing-and-rotating-clocks) · [Round controls](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/edge-sun-and-flux/RESULT.md) |
 
 Short paths: `two-orbiting`, `inside-the-pill` and `finding-the-sun` are under `artifacts/orbs-overlap/`; `two-twisted` is `notebook/workbook/opus/2026-11-30_two-twisted/`.
 
@@ -134,13 +163,15 @@ The proposal that the object would shed its remaining angular momentum quickly a
 
 Two AI-assisted literature searches were run against the observations above on 30 November 2026. One could see only search-result snippets. The other read full texts and returned sections, figures and equations. We checked the sources marked **opened** in the paper’s text or figures. **Abstract opened** records an abstract-only check. **Reported** identifies a result carried over from the search report.
 
-**The same model.** Wang, Xie and Zhou, "Excited oscillons: cascading levels and higher multipoles" (arXiv:2210.04969, Phys. Rev. D 108, 025006; opened) work in this same 2+1-dimensional φ⁶ model at g = 0.60 and 0.64. They prepare rotating dipoles and quadrupoles from a calculated profile of the form Φ(r) rˡ cos(ωt − lθ), report lifetimes of order 10⁴, 10³ and 10² for l = 1, 2, 3, and find that these end by separating into lumps. They name collisions as a possible origin of such states and do not simulate one. They do not measure angular-momentum loss.
+**The same real scalar model.** Wang, Xie and Zhou, “Excited oscillons: cascading levels and higher multipoles” (arXiv:2210.04969, Phys. Rev. D 108, 025006), examine several couplings. Figure 3 compares radially symmetric configurations at g = 0.48, 0.52, 0.56, 0.60 and 0.64. Figure 4 fits the lifetime of each radial excitation level over its sampled coupling range. Their separate prepared, phase-winding multipole examples at g = 0.64 have lifetimes of order 10⁴, 10³ and 10² for angular orders 1, 2 and 3 before breaking into lumps. The authors suggest collisions as a possible way to make these states. Their simulations start with the multipole profile and report its lifetime. Angular-momentum loss from a collision remnant lies outside that calculation. [Radial coupling survey, figures 3–4](https://arxiv.org/pdf/2210.04969#page=9) · [Prepared multipoles, section 4](https://arxiv.org/pdf/2210.04969#page=15)
+
+**Closest conceptual relative of the merged oval.** Desyatnikov, Buccoliero, Dennis and Kivshar describe a vortex-free, rotating elliptical light beam with transverse phase proportional to XY. In their low-power simulations of a saturable medium, weak radiative tails carry little power and enough angular momentum for the beam to round slowly. That pairing of an oval and quadrupolar phase flow closely resembles our remnant. Their complex optical envelope evolves along the propagation axis, whereas our real scalar field evolves in time. [Suppression of Collapse for Spiraling Elliptic Solitons, including figure 5](https://doi.org/10.1103/PhysRevLett.104.053902)
 
 **Off-axis collisions of real 2D oscillons.** Hindmarsh and Salmi, "Numerical investigations of oscillons in 2 dimensions" (arXiv:hep-th/0606016, Phys. Rev. D 74, 105005; opened) collide oscillons in the 2D φ⁴ and sine-Gordon models. Their off-axis collision (offset 5, in a set-up with speed 0.5) gives an attractive deflection of about 20°, and head-on outcomes depend on relative phase. Their second paper, "Oscillons and domain walls" (arXiv:0712.0614, Phys. Rev. D 77, 105025; opened), goes further: reducing the speed bends the paths more, and "there is a critical velocity, below which the oscillons do not scatter anymore, but merge together." The example is at speed about 0.2 with the centres offset by 5, and spiral waves leave the merger. The passage is one paragraph and one figure of three snapshots. No orbit is reported and the merged object is not followed. Salmi's PhD thesis (Leiden, 2008; reported) is said to show near-right-angle deflection and then merger at offset 11 and speeds near 0.1. **Merger of real oscillons from an off-axis collision is therefore already published.**
 
 **Capture into an orbit that radiates and shrinks.** Piette, Schroers and Zakrzewski, "Dynamics of baby Skyrmions" (arXiv:hep-ph/9410256; opened) find that baby Skyrmions in the attractive channel "may be captured into a bound orbit". The centres trace ellipse-like paths that shrink as energy is radiated (their figure 8: speed 0.1, impact parameter 12), and the authors say the final state is not clear. That model has three constrained fields and topological solitons. Hou, Saffin, Xie and Zhou, "Charge-swapping Q-balls in a logarithmic potential and Affleck-Dine condensate fragmentation" (arXiv:2202.08392, JHEP 07 (2022) 060; opened) scan impact parameter and speed for a Q-ball meeting an anti-Q-ball in a complex field. One outcome is a single charge-swapping Q-ball in which the positive and negative charges rotate around each other. Battye and Sutcliffe, "Q-ball dynamics" (arXiv:hep-th/0003252; opened) note a merged Q-ball that carries angular momentum because the collision was not head-on.
 
-**Rotation sidebands and where the angular momentum sits.** Almumin, Heeck, Rajaraman and Verhaaren, "Slowly rotating Q-balls" (arXiv:2302.11589; opened) give the perturbation of angular order M the time dependence e^(−i(ω+Mμ)t), where μ is the rotation rate. The rule ω₀ + nΩ in row 4 has the same structure. DeVries, Vassallo and Verhaaren, "Understanding the quantized angular momentum of rotating Q-balls" (arXiv:2602.15196; opened) write the angular momentum of a rotating Q-ball as a term in the phase gradient plus a term in the rotation of the pattern, which is the split used in row 6. Reported and not opened: Desyatnikov, Buccoliero, Dennis and Kivshar (Phys. Rev. Lett. 104, 053902), a rotating elliptic optical soliton with a quadrupolar phase term whose radiation removes angular momentum faster than power; Recati, Zambelli and Stringari (arXiv:cond-mat/0007152), quadrupolar irrotational flow in a rotating condensate; Lubk and co-workers (arXiv:1412.1943), phase recovered from intensity through the same continuity equation. All of these are complex fields. The k^(2n) threshold factor is textbook.
+**Rotation sidebands and where the angular momentum sits.** Almumin, Heeck, Rajaraman and Verhaaren, "Slowly rotating Q-balls" (arXiv:2302.11589; opened) give the perturbation of angular order M the time dependence e^(−i(ω+Mμ)t), where μ is the rotation rate. The rule ω₀ + nΩ in row 4 has the same structure. DeVries, Vassallo and Verhaaren, "Understanding the quantized angular momentum of rotating Q-balls" (arXiv:2602.15196; opened) write the angular momentum of a rotating Q-ball as a term in the phase gradient plus a term in the rotation of the pattern, which is the split used in row 6. The search also reported Recati, Zambelli and Stringari (arXiv:cond-mat/0007152), quadrupolar irrotational flow in a rotating condensate, and Lubk and co-workers (arXiv:1412.1943), phase recovered from intensity through the same continuity equation. All of these are complex fields. The k^(2n) threshold factor is textbook.
 
 **Long life and ellipticity.** Hindmarsh and Salmi (2006; opened) follow a round φ⁴ oscillon for 4.5 × 10⁶ time units, and find that an elliptical perturbation with no rotation decays, with an exponential fit drawn through it.
 
@@ -154,9 +185,9 @@ Two AI-assisted literature searches were run against the observations above on 3
 2. The measured account for that object: which sidebands carry the angular momentum, the phase-plus-pattern closure to 99.8%, and the budget through the n = 4 crossing.
 3. The finite-time standing deformation of the mirror-projected remnant (rows 11–12). Both field and velocity are projected, changing the energy and the modes present. A full, half and quarter deformation on the same fourfold background each oscillates over 6,000 time units. The damping time and normal-mode interpretation remain open.
 
-The separate mechanisms (sidebands, quadrupolar phase flow, threshold suppression, right-angle scattering, phase-dependent transfer) should be read as known physics observed in this object. The long life should not be read as surprising by itself either: g here is 1.44, Wang, Xie and Zhou report lifetimes growing exponentially with g, and the round oscillon in this model was followed for four million units under radial symmetry.
+Published work already describes sidebands, quadrupolar phase flow, threshold suppression, right-angle scattering and phase-dependent transfer. Wang, Xie and Zhou’s lifetime fits describe radially symmetric excitation levels within their sampled couplings. Extrapolating those trends to the lifetime of a collision-produced rotating remnant at g = 1.44 is unjustified. In a separate calculation at our parameters, the round oscillon was followed for four million time units under radial symmetry. [Wang et al., figure 4](https://arxiv.org/pdf/2210.04969#page=9)
 
-**How far this check goes.** We opened passages, not whole papers. The first reading of Wang, Xie and Zhou and of Hindmarsh and Salmi (2006) was through a reading assistant that returned quotations, without the first paper's appendices. We have not read the spinning-oscillon section of Zhou's review (arXiv:2411.16604) in full. We have not opened Salmi's thesis, the three papers listed as reported above, or the nonlinear-optics, boson-star and fuzzy-dark-matter papers the second search names as relatives (Buryak et al., Phys. Rev. Lett. 82, 81; Minzoni et al., Physica D 2015; Siemonsen and East, arXiv:2302.06627; Schwabe, Niemeyer and Engels, arXiv:1606.05151). A search that finds nothing is not evidence that nothing exists.
+**How far this check goes.** The checks cover the sections and figures identified above. The first reading of Wang, Xie and Zhou and of Hindmarsh and Salmi (2006) was through a reading assistant that returned quotations, and did not cover the first paper’s appendices. For this revision we checked Wang et al.’s radial coupling figures and their prepared multipole examples directly. We have not read the spinning-oscillon section of Zhou's review (arXiv:2411.16604) in full. We have not opened Salmi's thesis, the Recati and Lubk papers, or the nonlinear-optics, boson-star and fuzzy-dark-matter papers the second search names as relatives (Buryak et al., Phys. Rev. Lett. 82, 81; Minzoni et al., Physica D 2015; Siemonsen and East, arXiv:2302.06627; Schwabe, Niemeyer and Engels, arXiv:1606.05151). A search that finds nothing is not evidence that nothing exists.
 
 ## What is here and what is not
 
@@ -183,6 +214,8 @@ Original environment: macOS arm64, Python 3.14, NumPy 2.4.2, SciPy 1.17, Matplot
     python3 -B ../figure.py 4120000
 
 These rebuild the nearby-launch scores, both angular-momentum budgets, both fits and two figures from the compact recordings. Rerun from this copy after the names were removed, they rewrote every output byte for byte.
+
+In `artifacts/orbs-overlap/inside-the-pill/finding-the-sun/oval-mode-check/`, `python3 -B spin_shape.py --out /tmp/oscillon-spin-shape` reproduces the spin plot and numerical fits. `python3 -B compare.py --out /tmp/oscillon-oval-comparison.json` compares the standing and rotating clocks and radial profiles. Both commands read the supplied measurements. [Data, definitions and coverage](artifacts/orbs-overlap/inside-the-pill/finding-the-sun/oval-mode-check/RESULT.md#recompute-from-the-supplied-measurements)
 
 In `artifacts/orbs-overlap/inside-the-pill/finding-the-sun/boundary-and-oval/`:
 

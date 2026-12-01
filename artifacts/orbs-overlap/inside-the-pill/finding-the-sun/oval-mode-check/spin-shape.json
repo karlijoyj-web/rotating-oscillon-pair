@@ -1,0 +1,109 @@
+{
+  "f": {
+    "grid": "f",
+    "common_coefficient": 404.3940015931071,
+    "windows": {
+      "before_400k": {
+        "blocks": 160,
+        "coefficient_range": [
+          415.85203662626407,
+          486.1785635984869
+        ],
+        "max_prediction_error": 0.16821918556022974,
+        "rms_prediction_error": 0.0760181844990565,
+        "log_slope_normalized": 1.1319056255833788,
+        "log_slope_extensive": 0.8757195053155652,
+        "spin_over_I_omega_Q2_range": [
+          1.0317914194463016,
+          1.0407571866260796
+        ]
+      },
+      "common_late": {
+        "blocks": 600,
+        "coefficient_range": [
+          393.91758322035525,
+          415.70774660387116
+        ],
+        "max_prediction_error": 0.02721562228077745,
+        "rms_prediction_error": 0.015733246977158014,
+        "log_slope_normalized": 1.0710899283134652,
+        "log_slope_extensive": 0.906919563012173,
+        "spin_over_I_omega_Q2_range": [
+          1.028892426405088,
+          1.031929793999138
+        ]
+      },
+      "after_1.6M": {
+        "blocks": 1260,
+        "coefficient_range": [
+          378.7813112064585,
+          394.2851451847862
+        ],
+        "max_prediction_error": 0.06761867502139807,
+        "rms_prediction_error": 0.04942240887409086,
+        "log_slope_normalized": 1.0734350125550665,
+        "log_slope_extensive": 0.8807631617104944,
+        "spin_over_I_omega_Q2_range": [
+          1.0279602676172108,
+          1.0294455804274387
+        ]
+      },
+      "from_1.2M_to_end": {
+        "block_centres": [
+          1200990.0,
+          4118990.0
+        ],
+        "spin_ratio": 0.4735240519398504,
+        "squared_shape_ratio": 0.4972810389319667,
+        "pattern_rate_ratio": 1.024338003490448,
+        "endpoint_overprediction": 0.06723636695025093
+      }
+    }
+  },
+  "h": {
+    "grid": "h",
+    "common_coefficient": 403.79758411322274,
+    "windows": {
+      "before_400k": {
+        "blocks": 160,
+        "coefficient_range": [
+          415.51543313841944,
+          485.433638179878
+        ],
+        "max_prediction_error": 0.16817139902530798,
+        "rms_prediction_error": 0.07662560201701936,
+        "log_slope_normalized": 1.13168045321328,
+        "log_slope_extensive": 0.8755375142110816,
+        "spin_over_I_omega_Q2_range": [
+          1.0319616399471099,
+          1.040783617193037
+        ]
+      },
+      "common_late": {
+        "blocks": 600,
+        "coefficient_range": [
+          393.08185002775946,
+          415.52501176635286
+        ],
+        "max_prediction_error": 0.0282231570207484,
+        "rms_prediction_error": 0.016162840789801642,
+        "log_slope_normalized": 1.072426317793345,
+        "log_slope_extensive": 0.9041911352839468,
+        "spin_over_I_omega_Q2_range": [
+          1.0291358648289701,
+          1.0322272842186004
+        ]
+      },
+      "from_1.2M_to_end": {
+        "block_centres": [
+          1200990.0,
+          1598990.0
+        ],
+        "spin_ratio": 0.8547092252426266,
+        "squared_shape_ratio": 0.8642231129138583,
+        "pattern_rate_ratio": 1.0042126802667877,
+        "endpoint_overprediction": 0.02726082133964347
+      }
+    }
+  }
+}
