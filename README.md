@@ -290,7 +290,8 @@ The Staircase section above says that, apart from its two ends, no run in this p
 
 Arasto M.'s archive is included unchanged in `artifacts/orbs-overlap/inside-the-pill/finding-the-sun/tenth-spin/`, with its scripts, prepared fields, tracks and checksums. It is copyright Arasto M., under the same terms as this package. Its `README.txt` gives the commands that remeasure and rerun it, and `staircase_fit.py` in the same folder repeats the comparison above.
 
-## Added Dec 1, 2026: two later packages
+## Added Dec 1, 2026: three later packages
 
 - [oscillon-vortex-scattering](https://github.com/karlijoyj-web/oscillon-vortex-scattering) sends this study's spinning oval past a moving vortex in a second, complex field. With the same speed, lane and vortex, an oval spinning clockwise splits and leaves one part at the vortex, and one spinning counterclockwise stretches and recovers.
 - [oscillon-phased-array](https://github.com/karlijoyj-web/oscillon-phased-array) puts four oscillons of this equation at the corners of a square, with their oscillations staggered by a quarter period. The recoil from their radiation reverses every half wavelength of spacing.
+- [rotating-oscillon-3d](https://github.com/karlijoyj-web/rotating-oscillon-3d) moves to three dimensions. Two round oscillons pass off-center and merge into one bright-centered oval, whose long axis makes 167 full rotations. A single round oscillon given a twist, with no collision at all, turns at nearly the same rate.
