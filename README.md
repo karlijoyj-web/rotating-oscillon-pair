@@ -1,5 +1,7 @@
 # Two oscillons that capture, merge and spin down
 
+A separate fast, head-on collision in the smooth monodromy potential leaves a small oscillating core between two outgoing survivors. [Three-peak measurements and earlier work](artifacts/fast-pass-remnant/README.md)
+
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
 Made by one person working with AI models, with no physicist in the loop. Most of the separate effects are already published (see [Prior work](#prior-work)).
