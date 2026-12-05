@@ -19,15 +19,17 @@ The higher-cadence center probes give angular frequencies 0.90685 and 0.90727 on
 
 ## Earlier collisions
 
-Hahne, Klimas, Streibel and Zakrzewski showed in 2019 that two compact signum-Gordon oscillons in one dimension can emerge from a collision along with additional, smaller oscillons between them. Figure 38 resolves several scales in the central region. That is direct precedent for two survivors producing extra oscillons. The present experiment records a central, subthreshold remnant in a smooth two-dimensional monodromy potential. This search does not establish priority for that narrower setup. [2019 paper, Fig. 38](https://arxiv.org/html/1909.01992v2#SIII.F38)
+Hahne, Klimas, Streibel and Zakrzewski showed in 2019 that two compact signum-Gordon oscillons in one dimension can emerge from a collision along with additional, smaller oscillons between them. Figure 38 resolves several scales in the central region. That is direct precedent for two survivors producing extra oscillons. The present experiment records a central, subthreshold remnant in a smooth two-dimensional monodromy potential. This search does not establish priority for that narrower setup. [2019 paper, Fig. 38](https://arxiv.org/html/1909.01992v2#S3.F38)
 
 Hindmarsh and Salmi studied high-speed passage of oscillons in two spatial dimensions in quartic and sine-Gordon potentials. The much slower collisions in *Realistic Oscillon Interactions* cover mergers and bounces. Those are useful comparisons in speed, dimension and potential. [2006 two-dimensional collisions](https://arxiv.org/abs/hep-th/0606016) · [2025 low-speed collisions](https://arxiv.org/abs/2510.01597)
 
 Honda's earlier axisymmetric collision survey also classifies transmission and coalescence as distinct outcomes. Its second-moment classification tracks the outgoing parents well, but does not by itself test for a smaller surviving center. [Collision survey, Chapter 5](https://bh0.phas.ubc.ca/People/matt/Doc/Theses/Phd/honda.pdf#page=107)
 
+Two related studies resolve the central object directly. In a smooth complex scalar theory a Q-ball and an anti-Q-ball can re-emerge after an intermediate bubble collapses, leaving an oscillon at the center of mass (Fig. 17). In a one-dimensional real false-vacuum model, two incoming sphalerons can produce an oscillon at rest and two outward-moving oscillons with separately measured clocks (Fig. 7). The incoming objects and potentials differ from the two neutral oscillons launched here. [Q-ball collision, Fig. 17](https://doi.org/10.1007/JHEP12(2025)154) · [Sphaleron collision, Fig. 7](https://arxiv.org/html/2608.11370v1#S4.F7)
+
 ## Reproduction
 
-The original collision study supplied the driver and thresholds. This repeat added a field probe at the geometric center, a wider intermediate mesh and a longer follow-up. The two identical initial Gaussians have amplitude 7, width 4 and separation 16. The solver relaxes the profiles before boosting. Set the transverse offset or relative phase to reproduce the controls.
+Karli J. proposed two surviving parents and a small third core. Claude Opus 5.5 (Anthropic) suggested testing faster passages. Gemini 4 Neon (Google) supplied the collision driver, initial survey and thresholds. GPT-6.2 (OpenAI) added a field probe at the geometric center, a wider intermediate mesh, a longer follow-up and the literature comparison. The two identical initial Gaussians have amplitude 7, width 4 and separation 16. The solver relaxes the profiles before boosting. Set the transverse offset or relative phase to reproduce the controls.
 
 ```sh
 cc -O3 collision.c -lm -lpthread -o /tmp/fast-collision
