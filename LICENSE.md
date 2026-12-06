@@ -6,7 +6,7 @@ Copyright (c) 2026 Karli J.
 
 ## Code
 
-Every `.py`, `.c`, `.m` and `.metal` file is under the MIT License:
+The MIT License below covers the project's source code, build and automation scripts, and formal proofs, regardless of file extension.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -16,7 +16,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Text, figures, films and data
 
-The project's text, figures, films and data are under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+The project's text, figures, films and research data are covered by [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
 The Hubble photograph of NGC 1300 is a third-party image. Its crop and its appearance in the visual comparison retain the original image credit and source terms. [Image credit and source](figures/galaxy.md)
 
