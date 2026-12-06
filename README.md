@@ -1,7 +1,5 @@
 # Two oscillons that capture, merge and spin down
 
-A separate fast, head-on collision in the smooth monodromy potential leaves a small oscillating core between two outgoing survivors. [Three-peak measurements and earlier work](artifacts/fast-pass-remnant/README.md)
-
 Numerical observations in a 2+1-dimensional real scalar field with a φ⁶ potential. November 2026. Not peer reviewed.
 
 Made by one person working with AI models, with no physicist in the loop. Most of the separate effects are already published (see [Prior work](#prior-work)).
@@ -13,6 +11,10 @@ Can two initially round oscillons catch each other in a glancing encounter and l
 ![Two energy peaks orbiting each other, one recorded lap from earlier in the run, on repeat.](artifacts/orbs-overlap/two-orbiting/one-recorded-lap.gif)
 
 *One recorded lap from earlier in the run, on repeat.* [Watch the glancing encounter from launch](artifacts/orbs-overlap/two-orbiting/two-orbiting.mp4)
+
+[Strongest evidence](#strongest-evidence) · [Where the result is uncertain](#three-prominent-limitations) · [Predictions and outcomes](#scoreboard) · [Replay](#reproducing)
+
+What happens if the cores pass through each other, or if only one is present? A fast, head-on encounter in a smooth monodromy field leaves a small oscillating core between two outgoing survivors. In a separate three-dimensional experiment a single, nearly round oscillon gains spin after a small rotating nudge. [Fast passage and its central remnant](artifacts/fast-pass-remnant/README.md) · [Isolated 3D core and outgoing waves](https://github.com/karlijoyj-web/rotating-oscillon-3d/tree/main/isolated-spin)
 
 <a id="the-system"></a>
 
